@@ -1,7 +1,7 @@
 import { test, expect } from "@playwright/test";
 import { readFileSync } from "node:fs";
 import { execFileSync } from "node:child_process";
-test("RTL layouts and account journey", async ({ page }) => {
+test("J20 RTL layouts and account journey", async ({ page }) => {
     if (
         process.env.DB_DATABASE !== "nebras_browser" ||
         process.env.MAIL_MAILER !== "log"
@@ -27,7 +27,7 @@ test("RTL layouts and account journey", async ({ page }) => {
     const shot = async (name: string) => {
         await check();
         await page.screenshot({
-            path: "docs/reports/images/" + name + ".png",
+            path: "docs/reports/images/nb-02/" + name + ".png",
             fullPage: true,
         });
     };
@@ -79,7 +79,7 @@ test("RTL layouts and account journey", async ({ page }) => {
     await shot("today-phone");
     await expect(page.getByText("حفظنا دعوتك", { exact: false })).toBeVisible();
     await page.getByText("غرفي", { exact: true }).click();
-    await page.getByRole("button", { name: "إغلاق" }).click();
+    await expect(page.locator("h1")).toHaveText("غرفي");
     await page.getByText("حسابي", { exact: true }).click();
     await page.locator("input[type=number]").fill("6");
     await click();

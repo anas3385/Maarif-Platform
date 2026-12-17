@@ -12,6 +12,8 @@
         "@fontsource/ibm-plex-sans-arabic": "^5.2",
         "@inertiajs/vue3": "^2.2",
         "@lucide/vue": "^1.94.0",
+        "@types/qrcode": "^1.5.6",
+        "qrcode": "^1.5.4",
         "reka-ui": "^2.6",
         "vue": "^3.5"
     },

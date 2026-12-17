@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import Rooms from "./Rooms.vue";
 import { Head, Link, useForm, usePage, router } from "@inertiajs/vue3";
 import { ref, watch, computed } from "vue";
 import {
@@ -227,6 +228,7 @@ const notes: Record<string, string> = {
             </div>
         </section>
     </main>
+    <Rooms v-else-if="mode === 'rooms'" :invited="invited" />
     <main v-else-if="mode === 'today'" class="wrap dash">
         <small>اليوم</small>
         <h1>أهلاً، {{ member?.name }}</h1>
@@ -250,18 +252,26 @@ const notes: Record<string, string> = {
                 <p>
                     {{
                         invited
-                            ? "حفظنا دعوتك حتى فتح الانضمام للغرف."
+                            ? "حفظنا دعوتك. راجع تفاصيلها قبل الانضمام."
                             : pref?.intent === "teach"
-                              ? "سجّلنا رغبتك في الإشراف. سيُتاح طلب الغرفة عند فتح التسجيل للغرف."
+                              ? "يمكنك الآن تقديم طلب غرفة تعليمية مجانية."
                               : "لا توجد دروس مجدولة حالياً."
                     }}
                 </p>
+                <Link
+                    class="primary"
+                    :href="invited ? '/rooms?invite=1' : '/rooms'"
+                    >{{ invited ? "مراجعة الدعوة" : "استعرض غرفك" }}</Link
+                >
             </article>
         </section>
     </main>
     <main v-else-if="mode === 'admin'" class="wrap dash">
         <small>الإدارة المركزية</small>
         <h1>نظرة عامة</h1>
+        <Link class="primary mb-4" href="/rooms?admin=1"
+            >إدارة الغرف والطلبات</Link
+        >
         <section class="features">
             <div
                 v-for="(s, i) in ['الحسابات', 'البريد المؤكّد', 'رسائل التواصل']"
@@ -520,10 +530,14 @@ const notes: Record<string, string> = {
         <a href="#terms" @click="policy = 'terms'">الشروط</a
         ><a href="#privacy" @click="policy = 'privacy'">الخصوصية</a>
     </footer>
-    <nav v-if="member && ['today', 'profile'].includes(mode)" class="dock">
+    <nav
+        v-if="member && ['today', 'profile', 'rooms'].includes(mode)"
+        class="dock"
+    >
         <Link href="/today" :class="{ active: mode === 'today' }"
             ><Sun />اليوم</Link
-        ><button @click="drawer = 'rooms'"><Layers />غرفي</button
+        ><Link href="/rooms" :class="{ active: mode === 'rooms' }"
+            ><Layers />غرفي</Link
         ><button @click="drawer = 'messages'"><MessageSquare />الرسائل</button
         ><Link href="/profile" :class="{ active: mode === 'profile' }"
             ><UserRound />حسابي</Link

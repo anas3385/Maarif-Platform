@@ -7,7 +7,10 @@ export default defineConfig({
     use: {
         baseURL: "http://127.0.0.1:8137",
         launchOptions: process.env.CLOUD_CHROME
-            ? { executablePath: process.env.CLOUD_CHROME, args: chromium.args }
+            ? {
+                  executablePath: process.env.CLOUD_CHROME,
+                  args: chromium.args.filter((a) => a !== "--single-process"),
+              }
             : {},
     },
     webServer: {
