@@ -1,0 +1,35 @@
+{
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "dev": "vite",
+        "build": "vue-tsc --noEmit && vite build",
+        "test": "vitest run resources/js",
+        "e2e": "playwright test",
+        "lint": "eslint resources/js && prettier --check resources/js"
+    },
+    "dependencies": {
+        "@fontsource/ibm-plex-sans-arabic": "^5.2",
+        "@inertiajs/vue3": "^2.2",
+        "@lucide/vue": "^1.94.0",
+        "reka-ui": "^2.6",
+        "vue": "^3.5"
+    },
+    "devDependencies": {
+        "@playwright/test": "^1.55",
+        "@sparticuz/chromium": "^158.0.1",
+        "@tailwindcss/vite": "^4",
+        "@types/node": "^24",
+        "@vitejs/plugin-vue": "^6",
+        "eslint": "^9",
+        "eslint-plugin-vue": "^10",
+        "laravel-vite-plugin": "^2",
+        "prettier": "^3",
+        "tailwindcss": "^4",
+        "typescript": "^5.9",
+        "typescript-eslint": "^8",
+        "vite": "^7",
+        "vitest": "^4",
+        "vue-tsc": "^3"
+    }
+}
