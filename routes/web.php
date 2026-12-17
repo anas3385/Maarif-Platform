@@ -73,7 +73,7 @@ Route::middleware(['auth', 'verified'])->group(function () {
             Mail::raw('رمز دخول الإدارة صالح لخمس دقائق '.$code, fn ($m) => $m->to($r->user()->email)->subject('نبراس | تحقق الإدارة'));
 
             return redirect('/admin')->with('status', 'sent');
-        })->middleware('throttle:2,1');
+        })->middleware('throttle:2,1,admin-send');
         Route::post('/admin/verify', function (Request $r) {
             $code = $r->validate(['code' => 'required|digits:6'])['code'];
             $challenge = session('challenge');
@@ -85,6 +85,31 @@ Route::middleware(['auth', 'verified'])->group(function () {
             session(['admin_id' => $r->user()->id, 'admin_until' => time() + 1800]);
 
             return redirect('/admin');
-        })->middleware('throttle:5,5');
+        })->middleware('throttle:5,5,admin-check');
+    });
+});
+
+use App\Http\Controllers\ProposalController;
+use App\Http\Controllers\RoomController;
+
+Route::middleware(['auth', 'verified'])->group(function () {
+    Route::inertia('/rooms', 'rooms');
+    Route::prefix('hub')->group(function () {
+        Route::get('/', [RoomController::class, 'index']);
+        Route::get('/rooms/{id}', [RoomController::class, 'view']);
+        Route::get('/cover/{room}', [RoomController::class, 'cover']);
+        Route::post('/proposals', [ProposalController::class, 'create'])->middleware('throttle:15,1,draft');
+        Route::post('/proposals/{id}', [ProposalController::class, 'save']);
+        Route::post('/proposals/{id}/decision', [ProposalController::class, 'decide']);
+        Route::post('/rooms/{id}/settings', [RoomController::class, 'settings']);
+        Route::post('/rooms/{id}/state', [RoomController::class, 'transition']);
+        Route::post('/rooms/{id}/invite', [RoomController::class, 'invite'])->middleware('throttle:20,1,issue');
+        Route::post('/rooms/{id}/members/{member}', [RoomController::class, 'member']);
+        Route::post('/enter', [RoomController::class, 'enter'])->middleware('throttle:20,1,enter');
+        Route::post('/read', function () {
+            DB::table('room_alerts')->where('user_id', auth()->id())->whereNull('read_at')->update(['read_at' => now()]);
+
+            return ['ok' => true];
+        });
     });
 });

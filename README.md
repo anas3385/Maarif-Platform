@@ -13,17 +13,17 @@
 
 | المرحلة | الهدف | الحالة |
 |---|---|---|
-| NB-01 | التأسيس والهوية والحسابات | بانتظار مراجعة المالك |
-| NB-02 | الغرف والعضويات | لم تبدأ |
+| NB-01 | التأسيس والهوية والحسابات | مكتملة ومدمجة |
+| NB-02 | الغرف والعضويات | للمراجعة · v0.2.0 |
 | NB-03 | التعليم والتقييم | لم تبدأ |
 | NB-04 | التواصل والمتابعة الذكية | لم تبدأ |
 | NB-05 | الإدارة والجودة والنسخة التشغيلية | لم تبدأ |
 
 بعد المرحلة الخامسة تُختبر النسخة محلياً ثم على استضافة بنطاق أو نطاق فرعي مؤقت. لا حاجة إلى تثبيت محلي أثناء المراحل.
 
-## مراجعة NB-01
+## تقارير المراحل
 
-[تقرير الاختبارات والصور](docs/reports/NB-01.md) · [لوحة المراحل](review/roadmap/index.html) · [الشعار](public/logo.svg)
+[NB-02 والاختبارات والصور](docs/reports/NB-02.md) · [NB-01](docs/reports/NB-01.md) · [لوحة المراحل](review/roadmap/index.html) · [الشعار](public/logo.svg)
 
 تُفتح لوحة المراحل كملف HTML من نسخة المستودع. لا تتطلب اتصالاً بالخادم. تُعرض في GitHub كملف مصدر.
 
@@ -57,8 +57,11 @@ vendor/bin/phpstan analyse --memory-limit=768M
 npm run lint
 npm test
 npx playwright install chromium
-DB_DATABASE=nebras_browser php artisan migrate
+export NEBRAS_DEMO_PASSWORD="$(openssl rand -hex 12)"
+DB_DATABASE=nebras_browser php artisan migrate:fresh --seed --seeder=RoomsDemoSeeder
 DB_DATABASE=nebras_browser MAIL_MAILER=log APP_URL=http://127.0.0.1:8137 npm run e2e
 ```
 
-يبدأ Playwright خادم PHP على المنفذ 8137 ويستخدم سجل البريد الافتراضي. ينشئ حساباً إدارياً تجريبياً ويحدّث صور التقرير. خصص له قاعدة فارغة وسجلاً معزولاً. في الجلسة السحابية استُخدم CLOUD_CHROME لمسار Chromium المعزول.
+يبدأ Playwright خادم PHP على المنفذ 8137 ويستخدم سجل البريد الافتراضي. تنفذ رحلة الدعوة عامل طابور Laravel داخل الاختبار. ينشئ حساباً إدارياً تجريبياً ويحدّث صور التقرير. خصص قاعدة فارغة وسجلاً معزولاً. أمر migrate:fresh يحذف جداول قاعدة المتصفح التجريبية قبل إعادة تجهيزها. شغّل `php artisan queue:work` في بيئة التطبيق لمعالجة دعوات البريد. في الجلسة السحابية استُخدم CLOUD_CHROME لمسار Chromium المعزول.
+
+اختبار عمليتي اعتماد وقبول متزامنتين بعد تجهيز قاعدة Pest المعزولة بتشغيل `DB_DATABASE=nebras_test php tests/room-races.php`.

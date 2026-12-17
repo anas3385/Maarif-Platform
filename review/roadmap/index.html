@@ -76,13 +76,14 @@
     </header>
     <h1>متابعة المراحل</h1>
     <section>
-        <strong>٠ من ٥ معتمدة</strong
+        <strong>١ من ٥ معتمدة</strong
         ><label
             >عرض
             <select>
                 <option>كل المراحل</option>
                 <option>للمراجعة</option>
                 <option>لم تبدأ</option>
+                <option>مدمجة</option>
             </select></label
         >
     </section>
@@ -102,24 +103,31 @@
         function show() {
             document.querySelector("main").innerHTML = stages
                 .map(([name, goal], i) =>
-                    filter.selectedIndex && filter.selectedIndex !== (i ? 2 : 1)
+                    filter.selectedIndex &&
+                    filter.selectedIndex !== (!i ? 3 : i === 1 ? 1 : 2)
                         ? ""
                         : "<details " +
-                          (!i ? "open" : "") +
+                          (i === 1 ? "open" : "") +
                           "><summary><bdi>NB-0" +
                           (i + 1) +
                           "</bdi>" +
                           name +
                           "<span>" +
-                          (i ? "لم تبدأ" : "للمراجعة") +
+                          (!i
+                              ? "مكتملة ومدمجة"
+                              : i === 1
+                                ? "للمراجعة"
+                                : "لم تبدأ") +
                           "</span></summary><article>" +
                           goal +
                           "<section><span>السحابة · " +
-                          (i ? "لم تبدأ" : "راجع نتائج الفحص") +
+                          (i > 1 ? "لم تبدأ" : "راجع نتائج الفحص") +
                           "</span><span>المحلي · مؤجل</span><span>الاستضافة · مؤجلة</span></section>" +
                           (!i
                               ? '<section><a href="../../docs/reports/NB-01.md">تقرير الاختبارات</a><a href="../../docs/reports/images/join-phone.png">الهاتف</a><a href="../../docs/reports/images/contact-tablet.png">التابلت</a><a href="../../docs/reports/images/home-desktop.png">الحاسوب</a></section>'
-                              : "") +
+                              : i === 1
+                                ? '<section><a href="../../docs/reports/NB-02.md">تقرير الغرف</a><a href="../../docs/reports/images/nb-02/mine.png">الهاتف</a><a href="../../docs/reports/images/nb-02/teacher.png">التابلت</a><a href="../../docs/reports/images/nb-02/admin.png">الإدارة</a></section>'
+                                : "") +
                           "</article></details>",
                 )
                 .join("");

@@ -1,0 +1,281 @@
+.hub {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+    padding: 24px 0 calc(144px + env(safe-area-inset-bottom));
+    max-width: 1080px;
+}
+.hub .row,
+.hub .stats,
+.hub .tools {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+.hub .heading {
+    background: transparent;
+    border: 0;
+    justify-content: space-between;
+}
+.hub .heading h1 {
+    flex: 1;
+}
+.hub .tools > * {
+    flex: 1;
+    min-width: 120px;
+    margin: 0;
+}
+.hub .tools input {
+    flex: 3;
+}
+.hub .pills {
+    gap: 6px;
+}
+.hub button:not(.primary),
+.hub a {
+    min-height: 44px;
+    padding: 6px 12px;
+    border-radius: 10px;
+    background: #e7eef9;
+}
+.hub .pills button[aria-pressed="true"] {
+    background: var(--ink);
+    color: white;
+    box-shadow: inset 0 -3px var(--gold);
+}
+.hub button:disabled {
+    opacity: 0.5;
+}
+.hub .stats {
+    justify-content: flex-start;
+    background: #fff;
+    padding: 14px 18px;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+}
+.hub .stats b {
+    font-size: 20px;
+    color: var(--blue);
+}
+.hub .stats span {
+    margin-inline-end: 14px;
+}
+.hub .card {
+    gap: 14px;
+    min-width: 0;
+    grid-template-columns: minmax(0, 1fr);
+}
+.hub details.card {
+    display: block;
+}
+.hub details[open] summary {
+    margin-bottom: 16px;
+}
+.hub summary {
+    color: var(--blue);
+    font-weight: 600;
+}
+.hub summary:after {
+    content: "＋";
+}
+.hub details[open] > summary:after {
+    content: "−";
+}
+.hub .line,
+.hub dl > div {
+    padding-block: 12px;
+    border-bottom: 1px solid var(--line);
+}
+.hub dl > div {
+    display: grid;
+    grid-template-columns: minmax(88px, 30%) minmax(0, 1fr);
+    gap: 14px;
+}
+.hub dt {
+    color: #52647d;
+}
+.hub .editor,
+.hub .stack {
+    max-width: 800px;
+    width: 100%;
+    margin: auto;
+}
+.hub .stack {
+    display: grid;
+    gap: 14px;
+    margin-top: 16px;
+}
+.hub .roomList,
+.hub .formGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
+    gap: 18px;
+}
+.hub .roomList .row {
+    justify-content: space-between;
+}
+.hub .banner {
+    background: #073b78;
+    position: relative;
+    overflow: hidden;
+    padding: 18px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    min-height: 96px;
+    border-radius: 14px;
+    isolation: isolate;
+}
+.hub .banner.navy {
+    background: #0b2146;
+}
+.hub .banner.teal {
+    background: #075e61;
+}
+.hub .banner img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.24;
+    z-index: -1;
+}
+.hub .banner svg {
+    width: 36px;
+    height: 36px;
+    flex-shrink: 0;
+    color: #ffda76;
+}
+.hub span svg {
+    display: inline;
+}
+.hub .feedback {
+    position: sticky;
+    top: 6px;
+    background: #fff5da;
+    padding: 8px 14px;
+    z-index: 2;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: space-between;
+}
+.hub input,
+.hub select,
+.hub textarea {
+    max-width: 100%;
+    scroll-margin-block: 110px 180px;
+}
+.hub select {
+    text-overflow: ellipsis;
+}
+.hub .formGrid label span {
+    font-size: 13px;
+}
+.hub .formGrid label:has(textarea) {
+    grid-column: 1/-1;
+}
+.hub button,
+.hub a,
+.hub b,
+.hub p,
+.hub summary,
+.hub span {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+    min-width: 0;
+}
+.hub .card.row {
+    justify-content: space-between;
+}
+@media (max-width: 767px) {
+    .hub {
+        gap: 14px;
+        padding-top: 16px;
+    }
+    .hub .stats {
+        gap: 6px;
+    }
+    .hub .stats span {
+        margin-inline-end: 6px;
+    }
+    .hub .card {
+        padding: 16px;
+    }
+    .hub .pills button {
+        padding-inline: 10px;
+    }
+    .hub .formGrid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+    .hub .row {
+        gap: 8px;
+    }
+    .hub .row.pills {
+        gap: 6px;
+    }
+    .hub .tools input {
+        flex-basis: 100%;
+    }
+    .hub .card .row button {
+        flex: auto;
+    }
+    .hub .banner {
+        padding: 14px;
+    }
+    .hub .heading h1 {
+        font-size: 23px;
+    }
+}
+.hub summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    min-height: 44px;
+    cursor: pointer;
+}
+.hub summary span {
+    flex-shrink: 0;
+}
+.hub h1,
+.hub h2,
+.hub dd,
+.hub .banner,
+.hub strong,
+.hub .line {
+    overflow-wrap: anywhere;
+}
+.hub button,
+.hub a,
+.hub summary {
+    scroll-margin-block: 96px 130px;
+}
+.hub button svg,
+.hub a svg {
+    flex-shrink: 0;
+}
+.hub .pills {
+    justify-content: flex-start;
+}
+.hub .pills button {
+    flex: auto;
+}
+.hub .banner {
+    overflow-wrap: anywhere;
+}
+.hub .tools select {
+    min-width: 132px;
+}
+.hub .feedback {
+    overflow-wrap: anywhere;
+}
+.hub ~ .dock {
+    z-index: 4;
+}
