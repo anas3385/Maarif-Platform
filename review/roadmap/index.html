@@ -76,7 +76,7 @@
     </header>
     <h1>متابعة المراحل</h1>
     <section>
-        <strong>٣ من ٥ معتمدة</strong
+        <strong>٤ من ٥ مدمجة — الخامسة مرشح تجريبي</strong
         ><label
             >عرض
             <select>
@@ -87,7 +87,7 @@
             </select></label
         >
     </section>
-    <main></main>
+    <section><b>NB-05 · v0.5.0-candidate: لا نشر قبل اعتماد المالك</b><a href="../gallery/index.html">معرض 48 لقطة فعلية</a><a href="../../docs/reports/NB-05.md">تقرير الفحوص</a><a href="../../docs/reports/MVP-READINESS.md">الجاهزية</a><a href="../../docs/reports/OWNER-DECISIONS.md">قرارات المالك</a></section><main></main>
     <script>
         const stages = [
             [
@@ -104,24 +104,22 @@
             document.querySelector("main").innerHTML = stages
                 .map(([name, goal], i) =>
                     filter.selectedIndex &&
-                    filter.selectedIndex !== (i < 3 ? 3 : i === 3 ? 1 : 2)
+                    filter.selectedIndex !== (i < 4 ? 3 : 1)
                         ? ""
                         : "<details " +
-                          (i === 3 ? "open" : "") +
+                          (i === 4 ? "open" : "") +
                           "><summary><bdi>NB-0" +
                           (i + 1) +
                           "</bdi>" +
                           name +
                           "<span>" +
-                          (i < 3
+                          (i < 4
                               ? "مكتملة ومدمجة"
-                              : i === 3
-                                ? "للمراجعة"
-                                : "لم تبدأ") +
+                              : "مرشح للمراجعة") +
                           "</span></summary><article>" +
                           goal +
                           "<section><span>السحابة · " +
-                          (i > 3 ? "لم تبدأ" : "راجع نتائج الفحص") +
+                          "راجع نتائج الفحص" +
                           "</span><span>المحلي · مؤجل</span><span>الاستضافة · مؤجلة</span></section>" +
                           (!i
                               ? '<section><a href="../../docs/reports/NB-01.md">تقرير الاختبارات</a><a href="../../docs/reports/images/join-phone.png">الهاتف</a><a href="../../docs/reports/images/contact-tablet.png">التابلت</a><a href="../../docs/reports/images/home-desktop.png">الحاسوب</a></section>'

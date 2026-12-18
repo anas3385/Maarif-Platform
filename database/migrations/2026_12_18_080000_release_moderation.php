@@ -53,11 +53,18 @@ return new class extends Migration
     public function down(): void
     {
         // Generalized reports have no communication item; preserve them rather than silently deleting them.
-        if (DB::table('communication_reports')->whereNull('item_id')->exists()) {
-            throw new RuntimeException('Cannot roll back generalized reports without an approved data migration.');
+        if (DB::table('communication_reports')->whereNull('item_id')->orWhere('status', '!=', 'new')->orWhere('category', '!=', 'other')->exists()
+            || DB::table('moderation_events')->exists() || DB::table('room_quality_reviews')->exists()
+            || DB::table('users')->where('account_state', '!=', 'active')->orWhereNotNull('last_activity_at')->exists()
+            || DB::table('rooms')->where('admin_hold', true)->exists() || DB::table('room_communication')->whereNotNull('hidden_at')->exists()) {
+            throw new RuntimeException('Cannot roll back recorded release moderation data without an approved restoration plan.');
         }
         Schema::dropIfExists('room_quality_reviews');
         Schema::dropIfExists('moderation_events');
+        // MySQL can replace the original room foreign-key index with the composite unique index.
+        if (! Schema::hasIndex('communication_reports', ['room_id'])) {
+            Schema::table('communication_reports', fn (Blueprint $table) => $table->index('room_id', 'reports_room_fk_index'));
+        }
         Schema::table('communication_reports', function (Blueprint $table) {
             $table->dropUnique('reports_target_unique');
             $table->dropConstrainedForeignId('reviewer_id');

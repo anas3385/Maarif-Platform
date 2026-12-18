@@ -34,8 +34,8 @@ class BackupNebras extends Command
         $tmp = $directory.'/'.$name.'.sql';
         $archive = $directory.'/'.$name.'.zip';
         $handle = null;
-        $zip = new ZipArchive;
         try {
+            $zip = new ZipArchive;
             $connection = config('database.connections.mysql');
             if (config('database.default') !== 'mysql' || ! is_array($connection) || ! class_exists(ZipArchive::class)) {
                 throw new \RuntimeException('MySQL and PHP zip extension required.');
@@ -57,7 +57,6 @@ class BackupNebras extends Command
             if (! $process->isSuccessful() || $zip->open($archive, ZipArchive::CREATE | ZipArchive::EXCL) !== true) {
                 throw new \RuntimeException('Database export or archive failed.');
             }
-            chmod($archive, 0600);
             $manifest = ['version' => 'v0.5.0-candidate', 'created_at' => now()->toIso8601String(), 'files' => ['database.sql' => hash_file('sha256', $tmp)]];
             if (! $zip->addFile($tmp, 'database.sql')) {
                 throw new \RuntimeException('Cannot add database export.');
@@ -83,6 +82,7 @@ class BackupNebras extends Command
             if (! $zip->close()) {
                 throw new \RuntimeException('Cannot finalize archive.');
             }
+            chmod($archive, 0600);
             Cache::forever('nebras:last-backup', now()->toIso8601String());
             $this->info('Backup created: '.$name.'.zip');
 

@@ -1,0 +1,338 @@
+[
+  {
+    "name": "نظرة عامة للإدارة",
+    "cat": "الإدارة",
+    "src": "../../docs/reports/images/nb-05/02-admin-desktop.jpg",
+    "w": 1366,
+    "h": 1863
+  },
+  {
+    "name": "طلبات الغرف",
+    "cat": "الإدارة",
+    "src": "../../docs/reports/images/nb-05/02-admin.jpg",
+    "w": 1440,
+    "h": 1830
+  },
+  {
+    "name": "الإشعارات",
+    "cat": "التواصل",
+    "src": "../../docs/reports/images/nb-05/02-alerts.jpg",
+    "w": 360,
+    "h": 840
+  },
+  {
+    "name": "التواصل مع الإدارة",
+    "cat": "التواصل",
+    "src": "../../docs/reports/images/nb-05/02-contact-tablet.jpg",
+    "w": 768,
+    "h": 900
+  },
+  {
+    "name": "دليل الغرف",
+    "cat": "الإدارة",
+    "src": "../../docs/reports/images/nb-05/02-directory.jpg",
+    "w": 1440,
+    "h": 1340
+  },
+  {
+    "name": "سجل أحداث الغرفة",
+    "cat": "المشرف",
+    "src": "../../docs/reports/images/nb-05/02-events.jpg",
+    "w": 360,
+    "h": 1031
+  },
+  {
+    "name": "الرئيسية",
+    "cat": "الطالب",
+    "src": "../../docs/reports/images/nb-05/02-home-desktop.jpg",
+    "w": 1440,
+    "h": 900
+  },
+  {
+    "name": "معاينة الغرفة إدارياً",
+    "cat": "الإدارة",
+    "src": "../../docs/reports/images/nb-05/02-inspection.jpg",
+    "w": 1366,
+    "h": 1613
+  },
+  {
+    "name": "إدارة الدعوات",
+    "cat": "المشرف",
+    "src": "../../docs/reports/images/nb-05/02-invite.jpg",
+    "w": 360,
+    "h": 2358
+  },
+  {
+    "name": "التسجيل",
+    "cat": "الطالب",
+    "src": "../../docs/reports/images/nb-05/02-join-phone.jpg",
+    "w": 390,
+    "h": 900
+  },
+  {
+    "name": "طلبات الانضمام",
+    "cat": "المشرف",
+    "src": "../../docs/reports/images/nb-05/02-joins.jpg",
+    "w": 360,
+    "h": 840
+  },
+  {
+    "name": "أعضاء الغرفة",
+    "cat": "المشرف",
+    "src": "../../docs/reports/images/nb-05/02-members.jpg",
+    "w": 360,
+    "h": 1931
+  },
+  {
+    "name": "غرفي",
+    "cat": "الطالب",
+    "src": "../../docs/reports/images/nb-05/02-mine.jpg",
+    "w": 360,
+    "h": 840
+  },
+  {
+    "name": "خطة المادة",
+    "cat": "الطالب",
+    "src": "../../docs/reports/images/nb-05/02-plan.jpg",
+    "w": 768,
+    "h": 840
+  },
+  {
+    "name": "استكشاف ومعاينة غرفة",
+    "cat": "الطالب",
+    "src": "../../docs/reports/images/nb-05/02-preview.jpg",
+    "w": 360,
+    "h": 2306
+  },
+  {
+    "name": "غرفة خاصة",
+    "cat": "الطالب",
+    "src": "../../docs/reports/images/nb-05/02-private.jpg",
+    "w": 360,
+    "h": 840
+  },
+  {
+    "name": "مراجعة طلب إنشاء غرفة",
+    "cat": "الإدارة",
+    "src": "../../docs/reports/images/nb-05/02-review.jpg",
+    "w": 768,
+    "h": 3660
+  },
+  {
+    "name": "لوحة مراحل التطوير",
+    "cat": "الإدارة",
+    "src": "../../docs/reports/images/nb-05/02-roadmap.jpg",
+    "w": 1366,
+    "h": 850
+  },
+  {
+    "name": "داخل الغرفة",
+    "cat": "الطالب",
+    "src": "../../docs/reports/images/nb-05/02-room.jpg",
+    "w": 360,
+    "h": 840
+  },
+  {
+    "name": "العضويات",
+    "cat": "الإدارة",
+    "src": "../../docs/reports/images/nb-05/02-roster.jpg",
+    "w": 1366,
+    "h": 1446
+  },
+  {
+    "name": "إعدادات الغرفة",
+    "cat": "المشرف",
+    "src": "../../docs/reports/images/nb-05/02-settings.jpg",
+    "w": 360,
+    "h": 1314
+  },
+  {
+    "name": "إدارة حالة الغرفة",
+    "cat": "المشرف",
+    "src": "../../docs/reports/images/nb-05/02-state.jpg",
+    "w": 360,
+    "h": 1280
+  },
+  {
+    "name": "طلب غرفة — الخطوة الأولى",
+    "cat": "المشرف",
+    "src": "../../docs/reports/images/nb-05/02-step1.jpg",
+    "w": 360,
+    "h": 1531
+  },
+  {
+    "name": "طلب غرفة — الخطة",
+    "cat": "المشرف",
+    "src": "../../docs/reports/images/nb-05/02-step2.jpg",
+    "w": 360,
+    "h": 1303
+  },
+  {
+    "name": "طلب غرفة — الضوابط",
+    "cat": "المشرف",
+    "src": "../../docs/reports/images/nb-05/02-step3.jpg",
+    "w": 360,
+    "h": 1403
+  },
+  {
+    "name": "طلب غرفة — المراجعة",
+    "cat": "المشرف",
+    "src": "../../docs/reports/images/nb-05/02-step4.jpg",
+    "w": 360,
+    "h": 1709
+  },
+  {
+    "name": "دليل المشرفين",
+    "cat": "الإدارة",
+    "src": "../../docs/reports/images/nb-05/02-supervisors.jpg",
+    "w": 1024,
+    "h": 870
+  },
+  {
+    "name": "لوحة الإشراف",
+    "cat": "المشرف",
+    "src": "../../docs/reports/images/nb-05/02-teacher.jpg",
+    "w": 768,
+    "h": 1323
+  },
+  {
+    "name": "اليوم — لوحة البداية",
+    "cat": "الطالب",
+    "src": "../../docs/reports/images/nb-05/02-today-phone.jpg",
+    "w": 390,
+    "h": 868
+  },
+  {
+    "name": "الاختبار",
+    "cat": "الطالب",
+    "src": "../../docs/reports/images/nb-05/03-assessment.jpg",
+    "w": 390,
+    "h": 2425
+  },
+  {
+    "name": "إكمال المادة",
+    "cat": "الطالب",
+    "src": "../../docs/reports/images/nb-05/03-completed.jpg",
+    "w": 390,
+    "h": 1385
+  },
+  {
+    "name": "محرر الدروس",
+    "cat": "المشرف",
+    "src": "../../docs/reports/images/nb-05/03-editor.jpg",
+    "w": 390,
+    "h": 3256
+  },
+  {
+    "name": "قراءة الدرس",
+    "cat": "الطالب",
+    "src": "../../docs/reports/images/nb-05/03-lesson.jpg",
+    "w": 390,
+    "h": 2547
+  },
+  {
+    "name": "خريطة المسار",
+    "cat": "الطالب",
+    "src": "../../docs/reports/images/nb-05/03-map.jpg",
+    "w": 390,
+    "h": 1389
+  },
+  {
+    "name": "تقييم التطبيقات",
+    "cat": "المشرف",
+    "src": "../../docs/reports/images/nb-05/03-review.jpg",
+    "w": 390,
+    "h": 1114
+  },
+  {
+    "name": "تسليم التطبيق",
+    "cat": "الطالب",
+    "src": "../../docs/reports/images/nb-05/03-submission.jpg",
+    "w": 390,
+    "h": 2438
+  },
+  {
+    "name": "إعلانات الغرفة",
+    "cat": "التواصل",
+    "src": "../../docs/reports/images/nb-05/04-announcements.jpg",
+    "w": 390,
+    "h": 900
+  },
+  {
+    "name": "نقاش الدرس",
+    "cat": "التواصل",
+    "src": "../../docs/reports/images/nb-05/04-discussion.jpg",
+    "w": 390,
+    "h": 2008
+  },
+  {
+    "name": "مصفوفة المتابعة",
+    "cat": "المشرف",
+    "src": "../../docs/reports/images/nb-05/04-matrix.jpg",
+    "w": 1024,
+    "h": 1510
+  },
+  {
+    "name": "المراسلات الخاصة",
+    "cat": "التواصل",
+    "src": "../../docs/reports/images/nb-05/04-messages.jpg",
+    "w": 390,
+    "h": 1137
+  },
+  {
+    "name": "تحضير المنهاج",
+    "cat": "المشرف",
+    "src": "../../docs/reports/images/nb-05/04-preparation.jpg",
+    "w": 390,
+    "h": 2038
+  },
+  {
+    "name": "اليوم — التعافي والمراجعة",
+    "cat": "الطالب",
+    "src": "../../docs/reports/images/nb-05/04-today.jpg",
+    "w": 390,
+    "h": 2816
+  },
+  {
+    "name": "تفاصيل حساب المستخدم",
+    "cat": "الإدارة",
+    "src": "../../docs/reports/images/nb-05/05-account-detail.jpg",
+    "w": 1440,
+    "h": 1561
+  },
+  {
+    "name": "إدارة الحسابات",
+    "cat": "الإدارة",
+    "src": "../../docs/reports/images/nb-05/05-accounts.jpg",
+    "w": 1440,
+    "h": 5101
+  },
+  {
+    "name": "المؤشرات والتشغيل",
+    "cat": "الإدارة",
+    "src": "../../docs/reports/images/nb-05/05-central-overview.jpg",
+    "w": 1440,
+    "h": 1846
+  },
+  {
+    "name": "مراجعة جودة الغرفة",
+    "cat": "الإدارة",
+    "src": "../../docs/reports/images/nb-05/05-quality.jpg",
+    "w": 1440,
+    "h": 2319
+  },
+  {
+    "name": "معالجة بلاغ",
+    "cat": "الإدارة",
+    "src": "../../docs/reports/images/nb-05/05-report-detail.jpg",
+    "w": 1440,
+    "h": 1391
+  },
+  {
+    "name": "قائمة البلاغات",
+    "cat": "الإدارة",
+    "src": "../../docs/reports/images/nb-05/05-reports.jpg",
+    "w": 1440,
+    "h": 1491
+  }
+]
