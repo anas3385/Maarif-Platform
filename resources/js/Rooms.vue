@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, ref, onMounted } from "vue";
+import { computed, ref, onMounted, defineAsyncComponent } from "vue";
 import {
     Bell,
     BookOpen,
@@ -46,9 +46,11 @@ const tabs: Data = admin
           invite: "الدعوات",
       };
 const tab = ref(admin ? "requests" : query.has("invite") ? "invite" : "learn");
+const Course = defineAsyncComponent(() => import("./learning/Course.vue"));
 const roomTabs: Data = {
     main: "الرئيسية",
     plan: "الخطة",
+    tasks: "التطبيقات",
     members: "الأعضاء",
     invites: "الدعوات",
     settings: "الإعدادات",
@@ -70,9 +72,9 @@ const search = ref(""),
     sub = ref("main"),
     memberQuery = ref(""),
     memberState = ref("");
-const note = ref(""),
-    internal = ref(""),
-    reason = ref(""),
+const notes = ref<Record<number, string>>({});
+const internalNotes = ref<Record<number, string>>({});
+const reason = ref(""),
     resume = ref(""),
     email = ref(""),
     code = ref(""),
@@ -138,8 +140,6 @@ function clear() {
     memberState.value = "";
     issued.value = "";
     qr.value = "";
-    note.value = "";
-    internal.value = "";
 }
 async function run(task: () => Promise<void>) {
     if (busy.value) return;
@@ -209,11 +209,13 @@ function decision(p: Proposal, state: string) {
         await api("/proposals/" + p.id + "/decision", {
             state,
             capacity: state === "approved" ? capacity.value[p.id] : null,
-            reason: note.value,
-            internal: internal.value,
+            reason: notes.value[p.id],
+            internal: internalNotes.value[p.id],
         });
         await refresh();
         clear();
+        delete notes.value[p.id];
+        delete internalNotes.value[p.id];
         notice.value = "سُجّل القرار";
     });
 }
@@ -456,10 +458,6 @@ onMounted(() => run(refresh));
                         :key="p.id"
                         class="card"
                         name="request"
-                        @toggle="
-                            note = '';
-                            internal = '';
-                        "
                     >
                         <summary>
                             <b>{{ p.data.name || "طلب جديد" }} · {{ p.id }}</b
@@ -491,9 +489,13 @@ onMounted(() => run(refresh));
                                     min="1"
                             /></label>
                             <label
-                                >رسالة للمشرف<textarea v-model="note" /></label
+                                >رسالة للمشرف<textarea
+                                    v-model="notes[p.id]"
+                                /></label
                             ><label
-                                >ملاحظة داخلية<textarea v-model="internal" />
+                                >ملاحظة داخلية<textarea
+                                    v-model="internalNotes[p.id]"
+                                />
                             </label>
                             <div class="row">
                                 <button
@@ -693,6 +695,7 @@ onMounted(() => run(refresh));
                         ><button
                             v-if="
                                 ['main', 'plan', 'members'].includes(k) ||
+                                (!admin && k === 'tasks') ||
                                 owner ||
                                 (admin && k === 'history')
                             "
@@ -802,14 +805,22 @@ onMounted(() => run(refresh));
                         مغادرة الغرفة
                     </button>
                 </article>
-                <article v-if="sub === 'plan'" class="card">
+                <details v-if="sub === 'plan'" class="card">
+                    <summary>بيانات الغرفة والضوابط</summary>
                     <PlanSummary :data="room.data" /><button
                         v-if="owner && room.state !== 'closed'"
                         @click="create(room.id)"
                     >
                         طلب تعديل البيانات والضوابط
                     </button>
-                </article>
+                </details>
+                <Course
+                    v-if="!admin && (sub === 'plan' || sub === 'tasks')"
+                    :key="room.id + sub"
+                    :room-id="room.id"
+                    :owner="owner"
+                    :tasks="sub === 'tasks'"
+                />
                 <template v-if="sub === 'members'"
                     ><div class="tools">
                         <input

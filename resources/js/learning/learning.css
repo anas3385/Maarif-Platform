@@ -1,0 +1,95 @@
+.learning,
+.lesson-reader,
+.lesson-editor fieldset,
+.lesson-reader fieldset {
+    display: grid;
+    gap: 16px;
+    min-width: 0;
+}
+.learning > section,
+.learning > .lesson-reader,
+.learning > form {
+    width: 100%;
+    max-width: 720px;
+    margin-inline: auto;
+}
+.learning h2,
+.learning h3,
+.learning h4,
+.learning p {
+    margin: 0;
+}
+.learning p {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+.learning form {
+    display: grid;
+    gap: 12px;
+}
+.learning fieldset {
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    max-width: 100%;
+    min-inline-size: 0;
+    padding: 12px;
+}
+.learning legend {
+    padding-inline: 8px;
+    overflow-wrap: anywhere;
+    max-width: 100%;
+}
+.lesson-fields {
+    display: grid;
+    gap: 12px;
+    grid-template-columns: repeat(auto-fit, minmax(min(150px, 100%), 1fr));
+}
+.learning ol {
+    display: grid;
+    gap: 12px;
+    padding: 0;
+    list-style: none;
+    margin: 0;
+}
+.learning ol li {
+    padding: 12px;
+    border-block-start: 1px solid var(--line);
+    overflow-wrap: anywhere;
+}
+.learning .course-map {
+    border-inline-start: 3px solid #ffda76;
+    margin-inline-start: 8px;
+    padding-inline-start: 12px;
+}
+.learning .lesson-status {
+    display: inline-flex;
+    gap: 8px;
+    align-items: center;
+    color: #52647d;
+}
+.learning .lesson-status svg,
+.learning button svg {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    vertical-align: middle;
+}
+.learning .lesson-done {
+    color: #086044;
+}
+.lesson-attempt {
+    display: grid;
+    gap: 8px;
+    padding-block: 12px;
+    border-block-start: 1px solid var(--line);
+}
+.lesson-reader .lesson-choice {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    min-height: 44px;
+}
+.lesson-reader .lesson-choice input {
+    width: 20px;
+    min-height: 20px;
+}

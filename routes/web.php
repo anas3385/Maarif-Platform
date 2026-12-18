@@ -89,8 +89,10 @@ Route::middleware(['auth', 'verified'])->group(function () {
     });
 });
 
+use App\Http\Controllers\LessonEditorController;
 use App\Http\Controllers\ProposalController;
 use App\Http\Controllers\RoomController;
+use App\Http\Controllers\RoomLearningController;
 
 Route::middleware(['auth', 'verified'])->group(function () {
     Route::inertia('/rooms', 'rooms');
@@ -98,6 +100,19 @@ Route::middleware(['auth', 'verified'])->group(function () {
         Route::get('/', [RoomController::class, 'index']);
         Route::get('/rooms/{id}', [RoomController::class, 'view']);
         Route::get('/cover/{room}', [RoomController::class, 'cover']);
+        Route::prefix('learning/{room}')->group(function () {
+            Route::get('/', [RoomLearningController::class, 'index']);
+            Route::post('/units', [LessonEditorController::class, 'unit']);
+            Route::post('/move', [LessonEditorController::class, 'move']);
+            Route::post('/lessons/{lesson?}', [LessonEditorController::class, 'edit']);
+            Route::post('/lessons/{lesson}/publish', [LessonEditorController::class, 'publish']);
+            Route::get('/lessons/{lesson}', [RoomLearningController::class, 'show']);
+            Route::post('/lessons/{lesson}/progress', [RoomLearningController::class, 'progress']);
+            Route::post('/lessons/{lesson}/attempt', [RoomLearningController::class, 'submit']);
+            Route::get('/review', [RoomLearningController::class, 'reviewQueue']);
+            Route::post('/review/{attempt}', [RoomLearningController::class, 'review']);
+            Route::get('/attachment/{attempt}', [RoomLearningController::class, 'attachment']);
+        });
         Route::post('/proposals', [ProposalController::class, 'create'])->middleware('throttle:15,1,draft');
         Route::post('/proposals/{id}', [ProposalController::class, 'save']);
         Route::post('/proposals/{id}/decision', [ProposalController::class, 'decide']);
