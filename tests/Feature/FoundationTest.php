@@ -65,6 +65,7 @@ it('checks administrator challenge and expiry', function () {
     Mail::fake();
     $u = User::factory()->create(['is_admin' => true]);
     $this->actingAs($u)->post('/admin/send')->assertSessionHas('challenge');
+    expect(password_get_info(session('challenge')[0]))->toMatchArray(['algoName' => 'bcrypt', 'options' => ['cost' => 12]]);
     $this->withSession(['challenge' => [password_hash('123456', PASSWORD_DEFAULT), time() + 30, $u->id]])->post('/admin/verify', ['code' => '000000'])->assertSessionHasErrors();
     $this->post('/admin/verify', ['code' => '123456'])->assertSessionHas('admin_id', $u->id)->assertSessionMissing('challenge');
     $this->get('/admin')->assertSee('inquiries');

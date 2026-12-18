@@ -69,7 +69,8 @@ Route::middleware(['auth', 'verified'])->group(function () {
         });
         Route::post('/admin/send', function (Request $r) {
             $code = (string) random_int(100000, 999999);
-            session(['challenge' => [password_hash($code, PASSWORD_DEFAULT), time() + 300, $r->user()->id]]);
+            // Explicit bcrypt cost 12: PHP 8.4's default, kept identical on PHP 8.3 (default 10).
+            session(['challenge' => [password_hash($code, PASSWORD_BCRYPT, ['cost' => 12]), time() + 300, $r->user()->id]]);
             Mail::raw('رمز دخول الإدارة صالح لخمس دقائق '.$code, fn ($m) => $m->to($r->user()->email)->subject('نبراس | تحقق الإدارة'));
 
             return redirect('/admin')->with('status', 'sent');
