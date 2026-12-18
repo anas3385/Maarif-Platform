@@ -11,6 +11,7 @@ import {
 import { api } from "../rooms";
 import Editor from "./Editor.vue";
 import LessonReader from "./LessonReader.vue";
+import RoomCommunication from "../communication/RoomCommunication.vue";
 import ReviewQueue from "./ReviewQueue.vue";
 import {
     nextLesson,
@@ -20,11 +21,17 @@ import {
     type Plan,
 } from "./types";
 import "./learning.css";
-const props = defineProps<{ roomId: number; owner: boolean; tasks: boolean }>();
+const props = defineProps<{
+    roomId: number;
+    owner: boolean;
+    tasks: boolean;
+    uid: number;
+}>();
 const endpoint = "/learning/" + props.roomId;
 const plan = ref<Plan>();
 const lesson = ref<LessonView>();
 const preview = ref(false);
+const discussion = ref(false);
 const view = ref<"plan" | "editor" | "reader">("plan");
 const unitId = ref(0);
 const editLesson = ref<Lesson>();
@@ -84,6 +91,7 @@ function open(item: LessonCard, asStudent = false) {
         }
         lesson.value = result;
         preview.value = asStudent;
+        discussion.value = false;
         view.value = "reader";
     });
 }
@@ -162,6 +170,20 @@ onMounted(() => run(load));
                     :view="lesson"
                     :interactive="!owner && plan.active"
                     @refreshed="refreshLesson"
+                />
+                <button
+                    v-if="!preview && !tasks && lesson.lesson.publish_at"
+                    :aria-expanded="discussion"
+                    @click="discussion = !discussion"
+                >
+                    نقاش الدرس
+                </button>
+                <RoomCommunication
+                    v-if="discussion"
+                    :room-id="roomId"
+                    :lesson="lesson.lesson.id"
+                    :uid="uid"
+                    channel="discussion"
                 />
                 <button
                     v-if="

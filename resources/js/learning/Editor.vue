@@ -47,6 +47,44 @@ function addQuestion() {
     });
 }
 
+const pasted = ref("");
+function importDraft() {
+    try {
+        const input = JSON.parse(pasted.value);
+        if (!input || typeof input !== "object" || Array.isArray(input))
+            throw new Error();
+        const fields = {
+            title: "title",
+            goal: "goal",
+            idea: "idea",
+            source: "source",
+            example: "example",
+            task: "task",
+        } as const;
+        for (const key of Object.keys(fields) as (keyof typeof fields)[]) {
+            if (typeof input[key] === "string") draft.value[key] = input[key];
+        }
+        if (
+            Number.isInteger(input.minutes) &&
+            input.minutes >= 1 &&
+            input.minutes <= 360
+        )
+            draft.value.minutes = input.minutes;
+        if (
+            typeof input.question === "string" &&
+            draft.value.questions.length < 20
+        )
+            draft.value.questions.push({
+                type: "text",
+                prompt: input.question,
+            });
+        pasted.value = "";
+        error.value = "";
+    } catch {
+        error.value = "ألصق مسودة JSON صالحة.";
+    }
+}
+
 async function save(publish?: "now" | "schedule") {
     if (busy.value) return;
     if (publish === "schedule" && !at.value) {
@@ -90,6 +128,23 @@ async function save(publish?: "now" | "schedule") {
 <template>
     <form class="card lesson-editor" @submit.prevent="save()">
         <h2>{{ original ? "تحرير الدرس" : "درس جديد" }}</h2>
+        <details v-if="!original?.publish_at">
+            <summary>لصق مسودة التحضير</summary>
+            <label
+                >ناتج التحضير<textarea
+                    v-model="pasted"
+                    rows="4"
+                    maxlength="16000"
+                ></textarea>
+            </label>
+            <button type="button" :disabled="!pasted" @click="importDraft">
+                اعرض المسودة في المحرر
+            </button>
+            <small
+                >راجع الحقول والأسئلة قبل الحفظ. مفتاح الإجابة الخاص لا يُنقل إلى
+                نص الطالب.</small
+            >
+        </details>
         <label
             >العنوان<input v-model.trim="draft.title" required maxlength="120"
         /></label>

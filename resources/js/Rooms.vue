@@ -35,6 +35,7 @@ const tabs: Data = admin
     ? {
           requests: "الطلبات",
           all: "الغرف",
+          reports: "البلاغات",
           teachers: "المشرفون",
           joins: "العضويات",
       }
@@ -44,13 +45,43 @@ const tabs: Data = admin
           requests: "طلباتي",
           joins: "طلبات الانضمام",
           invite: "الدعوات",
+          inbox: "الرسائل",
       };
-const tab = ref(admin ? "requests" : query.has("invite") ? "invite" : "learn");
+const AlertPreferences = defineAsyncComponent(
+    () => import("./communication/AlertPreferences.vue"),
+);
+const Reports = defineAsyncComponent(
+    () => import("./communication/Reports.vue"),
+);
+const tab = ref(
+    admin
+        ? "requests"
+        : query.has("invite")
+          ? "invite"
+          : query.has("inbox")
+            ? "inbox"
+            : "learn",
+);
+const Communications = defineAsyncComponent(
+    () => import("./communication/RoomCommunication.vue"),
+);
+const communicationRoom = Number(query.get("room"));
+const communicationLearner = Number(query.get("learner")) || undefined;
+const RoomFollowup = defineAsyncComponent(
+    () => import("./followup/RoomFollowup.vue"),
+);
+const Curriculum = defineAsyncComponent(
+    () => import("./followup/Curriculum.vue"),
+);
 const Course = defineAsyncComponent(() => import("./learning/Course.vue"));
 const roomTabs: Data = {
     main: "الرئيسية",
     plan: "الخطة",
     tasks: "التطبيقات",
+    followup: "المتابعة",
+    curriculum: "المصادر",
+    messages: "مراسلة",
+    announcements: "الإعلانات",
     members: "الأعضاء",
     invites: "الدعوات",
     settings: "الإعدادات",
@@ -322,7 +353,32 @@ async function copy(value: string) {
         error.value = "انسخ النص مباشرة من الحقل";
     }
 }
-onMounted(() => run(refresh));
+onMounted(() =>
+    run(async () => {
+        await refresh();
+        const channel = query.get("channel");
+        if (
+            admin &&
+            Number.isSafeInteger(communicationRoom) &&
+            communicationRoom > 0
+        ) {
+            select("all");
+            await open(communicationRoom);
+        }
+        if (
+            !admin &&
+            Number.isSafeInteger(communicationRoom) &&
+            communicationRoom > 0 &&
+            (channel === "messages" ||
+                channel === "announcements" ||
+                channel === "followup" ||
+                channel === "tasks")
+        ) {
+            await open(communicationRoom);
+            sub.value = channel;
+        }
+    }),
+);
 </script>
 <template>
     <Head :title="admin ? 'إدارة الغرف | نبراس' : 'غرفي | نبراس'" />
@@ -404,14 +460,22 @@ onMounted(() => run(refresh));
                     </button>
                 </div>
                 <div
-                    v-if="!admin && !['alerts', 'invite'].includes(tab)"
+                    v-if="
+                        !admin &&
+                        !['alerts', 'invite', 'inbox', 'reports'].includes(tab)
+                    "
                     class="row"
                 >
                     <button class="primary" @click="create()">
                         <Plus />طلب غرفة مجانية</button
                     ><button @click="select('invite')">انضم برمز</button>
                 </div>
-                <div v-if="!['alerts', 'invite'].includes(tab)" class="tools">
+                <div
+                    v-if="
+                        !['alerts', 'invite', 'inbox', 'reports'].includes(tab)
+                    "
+                    class="tools"
+                >
                     <input
                         v-model="search"
                         type="search"
@@ -589,8 +653,30 @@ onMounted(() => run(refresh));
                         </button>
                     </div></template
                 >
+                <template v-else-if="tab === 'inbox'">
+                    <section class="card">
+                        <h2>رسائل الغرف</h2>
+                        <p v-if="!hub.rooms.length">
+                            ستظهر المحادثات بعد الانضمام إلى غرفة أو إنشاء غرفة.
+                        </p>
+                        <button
+                            v-for="item in hub.rooms"
+                            :key="item.id"
+                            @click="
+                                run(async () => {
+                                    await open(item.id);
+                                    sub = 'messages';
+                                })
+                            "
+                        >
+                            {{ item.data.name }}
+                        </button>
+                    </section>
+                </template>
+                <Reports v-else-if="tab === 'reports'" />
                 <template v-else-if="tab === 'alerts'"
                     ><h2>الإشعارات</h2>
+                    <AlertPreferences v-if="!admin" />
                     <button
                         v-if="hub.alerts.length"
                         @click="run(() => mutate('/read', {}))"
@@ -601,6 +687,7 @@ onMounted(() => run(refresh));
                     <div v-for="a in hub.alerts" :key="a.id" class="line">
                         {{ a.read_at ? "" : "● " }}{{ a.message }} ·
                         {{ date(a.created_at) }}
+                        <a v-if="a.link" :href="a.link">فتح الإشعار</a>
                     </div></template
                 >
                 <template v-else-if="tab === 'teachers'"
@@ -695,7 +782,12 @@ onMounted(() => run(refresh));
                         ><button
                             v-if="
                                 ['main', 'plan', 'members'].includes(k) ||
-                                (!admin && k === 'tasks') ||
+                                (!admin &&
+                                    [
+                                        'tasks',
+                                        'messages',
+                                        'announcements',
+                                    ].includes(k)) ||
                                 owner ||
                                 (admin && k === 'history')
                             "
@@ -820,6 +912,32 @@ onMounted(() => run(refresh));
                     :room-id="room.id"
                     :owner="owner"
                     :tasks="sub === 'tasks'"
+                    :uid="hub.uid"
+                />
+                <Curriculum
+                    v-if="owner && sub === 'curriculum'"
+                    :key="room.id"
+                    :room-id="room.id"
+                />
+                <RoomFollowup
+                    v-if="!admin && sub === 'followup'"
+                    :key="room.id"
+                    :room-id="room.id"
+                />
+                <Communications
+                    v-if="
+                        !admin &&
+                        (sub === 'messages' || sub === 'announcements')
+                    "
+                    :key="room.id + sub"
+                    :room-id="room.id"
+                    :channel="sub"
+                    :uid="hub.uid"
+                    :initial-learner="
+                        room.id === communicationRoom && sub === 'messages'
+                            ? communicationLearner
+                            : undefined
+                    "
                 />
                 <template v-if="sub === 'members'"
                     ><div class="tools">

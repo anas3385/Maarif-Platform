@@ -41,7 +41,7 @@ class RoomController
         }
         $list = $proposals->get();
         $events = DB::table('room_events')->whereIn('proposal_id', $list->modelKeys())->latest('id')->get($admin ? ['*'] : ['action', 'reason', 'created_at', 'proposal_id'])->groupBy('proposal_id');
-        $alerts = DB::table('room_alerts')->where('user_id', $uid)->latest('id')->limit(50)->get();
+        $alerts = DB::table('room_alerts')->where('user_id', $uid)->where(fn ($q) => $q->whereNull('visible_at')->orWhere('visible_at', '<=', now()))->latest('id')->limit(50)->get();
         $joins = Membership::query()->join('rooms', 'rooms.id', '=', 'memberships.room_id')->when(! $admin, fn ($q) => $q->where('user_id', $uid))->with('user:id,name')->selectRaw("memberships.*,json_unquote(json_extract(rooms.data,'$.name')) as title")->get();
         $invites = $admin ? [] : Invite::where('email', auth()->user()->email)->where('state', 'open')->whereFuture('expires_at')->get()->map(fn ($i) => ['id' => $i->id, 'code' => $i->code(), 'room' => $i->room_id]);
 

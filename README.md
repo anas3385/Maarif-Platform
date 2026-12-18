@@ -15,15 +15,15 @@
 |---|---|---|
 | NB-01 | التأسيس والهوية والحسابات | مكتملة ومدمجة |
 | NB-02 | الغرف والعضويات | مكتملة ومدمجة · v0.2.0 |
-| NB-03 | التعليم والتقييم | للمراجعة · v0.3.0 |
-| NB-04 | التواصل والمتابعة الذكية | لم تبدأ |
+| NB-03 | التعليم والتقييم | مكتملة ومدمجة · v0.3.0 |
+| NB-04 | التواصل والمتابعة الذكية | للمراجعة · v0.4.0 |
 | NB-05 | الإدارة والجودة والنسخة التشغيلية | لم تبدأ |
 
 بعد المرحلة الخامسة تُختبر النسخة محلياً ثم على استضافة بنطاق أو نطاق فرعي مؤقت. لا حاجة إلى تثبيت محلي أثناء المراحل.
 
 ## تقارير المراحل
 
-[NB-03 والاختبارات والصور](docs/reports/NB-03.md) · [NB-02](docs/reports/NB-02.md) · [NB-01](docs/reports/NB-01.md) · [لوحة المراحل](review/roadmap/index.html) · [الشعار](public/logo.svg)
+[NB-04 والاختبارات والصور](docs/reports/NB-04.md) · [NB-03](docs/reports/NB-03.md) · [NB-02](docs/reports/NB-02.md) · [NB-01](docs/reports/NB-01.md) · [لوحة المراحل](review/roadmap/index.html) · [الشعار](public/logo.svg)
 
 تُفتح لوحة المراحل كملف HTML من نسخة المستودع. لا تتطلب اتصالاً بالخادم. تُعرض في GitHub كملف مصدر.
 
@@ -58,8 +58,13 @@ npm run lint
 npm test
 npx playwright install chromium
 export NEBRAS_DEMO_PASSWORD="$(openssl rand -hex 12)"
-DB_DATABASE=nebras_browser php artisan migrate:fresh --seed --seeder=RoomsDemoSeeder
-DB_DATABASE=nebras_browser MAIL_MAILER=log APP_URL=http://127.0.0.1:8137 npm run e2e
+export DB_DATABASE=nebras_browser MAIL_MAILER=log APP_URL=http://127.0.0.1:8137
+php artisan migrate:fresh --seed --seeder=RoomsDemoSeeder
+npm run e2e -- foundation rooms
+php artisan migrate:fresh --seed --seeder=RoomsDemoSeeder
+npm run e2e -- learning
+php artisan migrate:fresh --seed --seeder=RoomsDemoSeeder
+npm run e2e -- communication followup
 ```
 
 يبدأ Playwright خادم PHP على المنفذ 8137 ويستخدم سجل البريد الافتراضي. تنفذ رحلة الدعوة عامل طابور Laravel داخل الاختبار. ينشئ حساباً إدارياً تجريبياً ويحدّث صور التقرير. خصص قاعدة فارغة وسجلاً معزولاً. أمر migrate:fresh يحذف جداول قاعدة المتصفح التجريبية قبل إعادة تجهيزها. شغّل `php artisan queue:work` في بيئة التطبيق لمعالجة دعوات البريد. في الجلسة السحابية استُخدم CLOUD_CHROME لمسار Chromium المعزول.
@@ -67,3 +72,5 @@ DB_DATABASE=nebras_browser MAIL_MAILER=log APP_URL=http://127.0.0.1:8137 npm run
 اختبار عمليتي اعتماد وقبول متزامنتين بعد تجهيز قاعدة Pest المعزولة بتشغيل `DB_DATABASE=nebras_test php tests/room-races.php`.
 
 يجهّز اختبار التدريس غرفة تجريبية إضافية فقط عند تشغيل Playwright على قاعدة المتصفح. اضبط توقيت الخادم على UTC. تتطلب مرفقات التطبيقات ضبط حد PHP لرفع الملفات إلى 5 ميغابايت على الأقل وحد طلب POST أكبر من ذلك.
+
+يفحص الأمر `php artisan nebras:followup` دورات متابعة الغرف، وهو مجدول يوميًا في Laravel. في الاستضافة اربط `php artisan schedule:run` بمهام Cron ضمن تجهيز NB-05.

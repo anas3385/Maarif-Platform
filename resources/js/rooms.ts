@@ -67,6 +67,7 @@ export type Hub = {
     joins: Member[];
     inbox: Invitation[];
     alerts: {
+        link?: string | null;
         id: number;
         message: string;
         created_at: string;
