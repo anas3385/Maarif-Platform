@@ -89,6 +89,7 @@ Route::middleware(['auth', 'verified'])->group(function () {
     });
 });
 
+use App\Http\Controllers\AdminOperationsController;
 use App\Http\Controllers\AlertPreferencesController;
 use App\Http\Controllers\CommunicationReportController;
 use App\Http\Controllers\CurriculumController;
@@ -111,7 +112,19 @@ Route::middleware(['auth', 'verified'])->group(function () {
         Route::post('/followup/{room}/acknowledge', [FollowupController::class, 'acknowledge']);
         Route::get('/followup/{room}', [FollowupController::class, 'room']);
         Route::post('/followup/{room}/{lesson}', [FollowupController::class, 'update'])->middleware('throttle:30,1,learning-followup');
+        Route::prefix('admin-operations')->group(function () {
+            Route::get('/dashboard', [AdminOperationsController::class, 'dashboard']);
+            Route::get('/users', [AdminOperationsController::class, 'users']);
+            Route::get('/users/{user}', [AdminOperationsController::class, 'user']);
+            Route::post('/users/{user}', [AdminOperationsController::class, 'account'])->middleware('throttle:20,1,admin-accounts');
+            Route::get('/rooms/{room}', [AdminOperationsController::class, 'room']);
+            Route::post('/rooms/{room}', [AdminOperationsController::class, 'roomAction'])->middleware('throttle:20,1,admin-rooms');
+            Route::post('/rooms/{room}/quality', [AdminOperationsController::class, 'quality']);
+        });
         Route::get('/communication-reports', [CommunicationReportController::class, 'index']);
+        Route::get('/communication-reports/{report}/history', [CommunicationReportController::class, 'history']);
+        Route::post('/communication-reports/{report}', [CommunicationReportController::class, 'decide'])->middleware('throttle:20,1,report-decisions');
+        Route::post('/reports/{room}', [CommunicationReportController::class, 'general'])->middleware('throttle:10,1,communication-report');
         Route::post('/communication/{room}/report/{item}', [CommunicationReportController::class, 'store'])->middleware('throttle:10,1,communication-report');
         Route::get('/curriculum/{room}', [CurriculumController::class, 'index']);
         Route::post('/curriculum/{room}', [CurriculumController::class, 'store']);

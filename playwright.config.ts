@@ -9,7 +9,9 @@ export default defineConfig({
         launchOptions: process.env.CLOUD_CHROME
             ? {
                   executablePath: process.env.CLOUD_CHROME,
-                  args: chromium.args.filter((a) => a !== "--single-process"),
+                  args: process.env.CLOUD_CHROME_SINGLE_PROCESS
+                      ? chromium.args
+                      : chromium.args.filter((a) => a !== "--single-process"),
               }
             : {},
     },

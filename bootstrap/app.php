@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Middleware\AccountAccess;
 use App\Http\Middleware\HandleInertiaRequests;
 use Illuminate\Foundation\Application;
 use Illuminate\Foundation\Configuration\Exceptions;
@@ -12,7 +13,7 @@ return Application::configure(basePath: dirname(__DIR__))
         health: '/up',
     )
     ->withMiddleware(function (Middleware $middleware): void {
-        $middleware->web(append: [HandleInertiaRequests::class]);
+        $middleware->web(append: [AccountAccess::class, HandleInertiaRequests::class]);
         $middleware->redirectUsersTo('/today');
 
     })

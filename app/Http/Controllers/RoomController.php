@@ -125,8 +125,10 @@ class RoomController
             $room = Room::lockForUpdate()->findOrFail($id);
             $action = $d['state'];
             $next = $action;
+            abort_if($room->admin_hold && ! $this->admin() && $action === 'active', 403, 'الغرفة موقوفة بقرار إداري.');
             if (in_array($action, ['closed', 'reopen'])) {
                 abort_unless($this->admin(), 403);
+                abort_if($action === 'reopen' && $room->owner->account_state === 'suspended', 409);
             } else {
                 $this->owner($room);
             }

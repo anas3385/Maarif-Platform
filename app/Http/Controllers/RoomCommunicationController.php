@@ -42,7 +42,7 @@ class RoomCommunicationController
 
         return [
             'owner' => $owner,
-            'writable' => $room->state === 'active',
+            'writable' => $room->state === 'active' && $request->user()->account_state === 'active',
             'learner' => $learner,
             'learners' => $learners,
             'items' => $items->take(50)->values(),
@@ -52,6 +52,7 @@ class RoomCommunicationController
 
     public function store(Request $request, Room $room)
     {
+        abort_unless($request->user()->account_state === 'active', 403, 'المشاركة مقيدة مؤقتاً.');
         $input = $request->validate([
             'channel' => 'required|in:messages,announcements,discussion',
             'learner' => 'nullable|integer|min:1',
@@ -109,6 +110,7 @@ class RoomCommunicationController
 
     public function group(Request $request, Room $room)
     {
+        abort_unless($request->user()->account_state === 'active', 403, 'المشاركة مقيدة مؤقتاً.');
         $input = $request->validate([
             'learners' => 'required|array|list|min:2|max:50',
             'learners.*' => 'required|integer|min:1|distinct',
@@ -166,7 +168,7 @@ class RoomCommunicationController
 
     private function items(Room $room, string $channel, ?int $learner, ?int $lesson): Builder
     {
-        return DB::table('room_communication')->where([
+        return DB::table('room_communication')->whereNull('hidden_at')->where([
             'room_id' => $room->id,
             'kind' => $channel,
             'learner_id' => $learner,

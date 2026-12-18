@@ -27,6 +27,8 @@ import {
 } from "./rooms";
 import ProposalForm from "./ProposalForm.vue";
 import PlanSummary from "./PlanSummary.vue";
+import RoomQuality from "./admin/RoomQuality.vue";
+import GeneralReport from "./communication/GeneralReport.vue";
 import "./rooms.css";
 defineProps<{ invited?: boolean }>();
 const query = new URLSearchParams(location.search),
@@ -897,6 +899,22 @@ onMounted(() =>
                         مغادرة الغرفة
                     </button>
                 </article>
+                <GeneralReport
+                    v-if="!admin && sub === 'main'"
+                    :room-id="room.id"
+                    type="room"
+                />
+                <GeneralReport
+                    v-if="!staff && sub === 'main'"
+                    :room-id="room.id"
+                    type="user"
+                    :target="room.owner_id"
+                />
+                <RoomQuality
+                    v-if="admin && sub === 'main'"
+                    :key="room.id"
+                    :room-id="room.id"
+                />
                 <details v-if="sub === 'plan'" class="card">
                     <summary>بيانات الغرفة والضوابط</summary>
                     <PlanSummary :data="room.data" /><button

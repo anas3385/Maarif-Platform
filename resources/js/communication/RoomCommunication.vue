@@ -108,10 +108,12 @@ function send() {
 }
 const reportItem = ref<number>();
 const reason = ref("");
+const category = ref("other");
 function report() {
     void run(async () => {
         await api(endpoint + "/report/" + reportItem.value, {
             reason: reason.value,
+            category: category.value,
         });
         reportItem.value = undefined;
         reason.value = "";
@@ -291,6 +293,20 @@ onMounted(() => run(() => load()));
                             rows="2"
                         ></textarea>
                     </label>
+                    <label
+                        >التصنيف<select v-model="category">
+                            <option value="other">أخرى</option>
+                            <option value="abuse">إساءة</option>
+                            <option value="bullying">تنمر</option>
+                            <option value="defamation">تشهير</option>
+                            <option value="privacy">انتهاك الخصوصية</option>
+                            <option value="inappropriate">غير مناسب</option>
+                            <option value="spam">إزعاج</option>
+                            <option value="impersonation">انتحال</option>
+                            <option value="authority">إساءة الصلاحية</option>
+                            <option value="offtopic">خارج التعلم</option>
+                        </select></label
+                    >
                     <p>يُرفق هذا المحتوى المحدد بالبلاغ.</p>
                     <div class="row">
                         <button class="primary" :disabled="busy">
