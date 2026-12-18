@@ -538,7 +538,7 @@ const notes: Record<string, string> = {
             ><Sun />اليوم</Link
         ><Link href="/rooms" :class="{ active: mode === 'rooms' }"
             ><Layers />غرفي</Link
-        ><button @click="drawer = 'messages'"><MessageSquare />الرسائل</button
+        ><Link href="/rooms?inbox=1"><MessageSquare />الرسائل</Link
         ><Link href="/profile" :class="{ active: mode === 'profile' }"
             ><UserRound />حسابي</Link
         >

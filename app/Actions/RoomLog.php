@@ -11,10 +11,10 @@ class RoomLog
         return DB::table('room_events')->insertGetId(['actor_id' => auth()->id(), 'action' => $action, 'room_id' => $room, 'proposal_id' => $proposal, 'reason' => $reason, 'internal' => $internal, 'target_id' => $target, 'created_at' => now()]);
     }
 
-    public static function alert(int $event, iterable $ids, string $message): void
+    public static function alert(int $event, iterable $ids, string $message, ?string $link = null): void
     {
         foreach (collect($ids)->unique()->chunk(500) as $chunk) {
-            DB::table('room_alerts')->insertOrIgnore($chunk->map(fn ($id) => ['user_id' => $id, 'event_id' => $event, 'message' => $message, 'created_at' => now()])->all());
+            DB::table('room_alerts')->insertOrIgnore($chunk->map(fn ($id) => ['user_id' => $id, 'event_id' => $event, 'message' => $message, 'link' => $link, 'created_at' => now()])->all());
         }
     }
 }

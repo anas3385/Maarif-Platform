@@ -91,6 +91,7 @@ Route::middleware(['auth', 'verified'])->group(function () {
 
 use App\Http\Controllers\LessonEditorController;
 use App\Http\Controllers\ProposalController;
+use App\Http\Controllers\RoomCommunicationController;
 use App\Http\Controllers\RoomController;
 use App\Http\Controllers\RoomLearningController;
 
@@ -100,6 +101,8 @@ Route::middleware(['auth', 'verified'])->group(function () {
         Route::get('/', [RoomController::class, 'index']);
         Route::get('/rooms/{id}', [RoomController::class, 'view']);
         Route::get('/cover/{room}', [RoomController::class, 'cover']);
+        Route::get('/communication/{room}', [RoomCommunicationController::class, 'index']);
+        Route::post('/communication/{room}', [RoomCommunicationController::class, 'store'])->middleware('throttle:30,1,communication');
         Route::prefix('learning/{room}')->group(function () {
             Route::get('/', [RoomLearningController::class, 'index']);
             Route::post('/units', [LessonEditorController::class, 'unit']);
