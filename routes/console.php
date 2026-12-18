@@ -1,5 +1,6 @@
 <?php
 
+use App\Learning\RoomActivity;
 use App\Models\User;
 use Illuminate\Support\Facades\Artisan;
 
@@ -10,3 +11,7 @@ Artisan::command('nebras:admin {email}', function () {
         $this->info('Administrator enabled');
     }
 });
+
+Artisan::command('nebras:followup', function () {
+    app(RoomActivity::class)->scan();
+})->purpose('Check room follow-up cycles')->daily()->withoutOverlapping();

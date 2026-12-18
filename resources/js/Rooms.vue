@@ -35,6 +35,7 @@ const tabs: Data = admin
     ? {
           requests: "الطلبات",
           all: "الغرف",
+          reports: "البلاغات",
           teachers: "المشرفون",
           joins: "العضويات",
       }
@@ -46,6 +47,12 @@ const tabs: Data = admin
           invite: "الدعوات",
           inbox: "الرسائل",
       };
+const AlertPreferences = defineAsyncComponent(
+    () => import("./communication/AlertPreferences.vue"),
+);
+const Reports = defineAsyncComponent(
+    () => import("./communication/Reports.vue"),
+);
 const tab = ref(
     admin
         ? "requests"
@@ -60,11 +67,19 @@ const Communications = defineAsyncComponent(
 );
 const communicationRoom = Number(query.get("room"));
 const communicationLearner = Number(query.get("learner")) || undefined;
+const RoomFollowup = defineAsyncComponent(
+    () => import("./followup/RoomFollowup.vue"),
+);
+const Curriculum = defineAsyncComponent(
+    () => import("./followup/Curriculum.vue"),
+);
 const Course = defineAsyncComponent(() => import("./learning/Course.vue"));
 const roomTabs: Data = {
     main: "الرئيسية",
     plan: "الخطة",
     tasks: "التطبيقات",
+    followup: "المتابعة",
+    curriculum: "المصادر",
     messages: "مراسلة",
     announcements: "الإعلانات",
     members: "الأعضاء",
@@ -343,10 +358,21 @@ onMounted(() =>
         await refresh();
         const channel = query.get("channel");
         if (
+            admin &&
+            Number.isSafeInteger(communicationRoom) &&
+            communicationRoom > 0
+        ) {
+            select("all");
+            await open(communicationRoom);
+        }
+        if (
             !admin &&
             Number.isSafeInteger(communicationRoom) &&
             communicationRoom > 0 &&
-            (channel === "messages" || channel === "announcements")
+            (channel === "messages" ||
+                channel === "announcements" ||
+                channel === "followup" ||
+                channel === "tasks")
         ) {
             await open(communicationRoom);
             sub.value = channel;
@@ -435,7 +461,8 @@ onMounted(() =>
                 </div>
                 <div
                     v-if="
-                        !admin && !['alerts', 'invite', 'inbox'].includes(tab)
+                        !admin &&
+                        !['alerts', 'invite', 'inbox', 'reports'].includes(tab)
                     "
                     class="row"
                 >
@@ -444,7 +471,9 @@ onMounted(() =>
                     ><button @click="select('invite')">انضم برمز</button>
                 </div>
                 <div
-                    v-if="!['alerts', 'invite', 'inbox'].includes(tab)"
+                    v-if="
+                        !['alerts', 'invite', 'inbox', 'reports'].includes(tab)
+                    "
                     class="tools"
                 >
                     <input
@@ -644,8 +673,10 @@ onMounted(() =>
                         </button>
                     </section>
                 </template>
+                <Reports v-else-if="tab === 'reports'" />
                 <template v-else-if="tab === 'alerts'"
                     ><h2>الإشعارات</h2>
+                    <AlertPreferences v-if="!admin" />
                     <button
                         v-if="hub.alerts.length"
                         @click="run(() => mutate('/read', {}))"
@@ -881,6 +912,17 @@ onMounted(() =>
                     :room-id="room.id"
                     :owner="owner"
                     :tasks="sub === 'tasks'"
+                    :uid="hub.uid"
+                />
+                <Curriculum
+                    v-if="owner && sub === 'curriculum'"
+                    :key="room.id"
+                    :room-id="room.id"
+                />
+                <RoomFollowup
+                    v-if="!admin && sub === 'followup'"
+                    :key="room.id"
+                    :room-id="room.id"
                 />
                 <Communications
                     v-if="

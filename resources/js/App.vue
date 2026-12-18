@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import Rooms from "./Rooms.vue";
+import TodayFollowup from "./followup/Today.vue";
 import { Head, Link, useForm, usePage, router } from "@inertiajs/vue3";
 import { ref, watch, computed } from "vue";
 import {
@@ -265,6 +266,7 @@ const notes: Record<string, string> = {
                 >
             </article>
         </section>
+        <TodayFollowup />
     </main>
     <main v-else-if="mode === 'admin'" class="wrap dash">
         <small>الإدارة المركزية</small>

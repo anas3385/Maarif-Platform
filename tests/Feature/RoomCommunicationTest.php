@@ -62,3 +62,13 @@ it('checks active membership and room state even when opening a notice link', fu
     $this->room->members()->where('user_id', $this->learner->id)->update(['state' => 'removed']);
     $this->getJson($this->endpoint)->assertForbidden();
 });
+
+it('delivers separate private copies in a group send', function () {
+    $data = ['learners' => [$this->learner->id, $this->peer->id], 'body' => 'رسالة فردية للمجموعة', 'request_id' => Str::uuid()->toString()];
+    $this->actingAs($this->learner)->postJson($this->endpoint.'/group', $data)->assertForbidden();
+    $this->actingAs($this->room->owner)->postJson($this->endpoint.'/group', $data)->assertJsonPath('created', 2);
+    $this->postJson($this->endpoint.'/group', $data)->assertJsonPath('created', 0);
+    $this->actingAs($this->peer)->getJson($this->endpoint)->assertJsonCount(1, 'items')
+        ->assertJsonMissingPath('items.0.learner_id')->assertJsonPath('items.0.body', $data['body']);
+    $this->assertDatabaseCount('room_alerts', 2);
+});

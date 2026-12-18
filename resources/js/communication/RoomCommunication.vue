@@ -19,7 +19,8 @@ type Feed = {
 };
 const props = defineProps<{
     roomId: number;
-    channel: "messages" | "announcements";
+    channel: "messages" | "announcements" | "discussion";
+    lesson?: number;
     initialLearner?: number;
     uid: number;
 }>();
@@ -31,19 +32,24 @@ const busy = ref(false);
 const error = ref("");
 const status = ref("");
 const channelName = computed(() =>
-    props.channel === "messages" ? "مراسلة الغرفة" : "إعلانات الغرفة",
+    props.channel === "discussion"
+        ? "نقاش الدرس"
+        : props.channel === "messages"
+          ? "مراسلة الغرفة"
+          : "إعلانات الغرفة",
 );
 const canWrite = computed(
     () =>
         feed.value?.writable &&
         (props.channel === "announcements"
             ? feed.value.owner
-            : feed.value.learner !== null),
+            : props.channel === "discussion" || feed.value.learner !== null),
 );
 let pending: { key: string; text: string; learner: number | null } | undefined;
 
 async function load(before?: number) {
     const params = new URLSearchParams({ channel: props.channel });
+    if (props.lesson) params.set("lesson", String(props.lesson));
     if (learner.value) params.set("learner", String(learner.value));
     if (before) params.set("before", String(before));
     const data = await api<Feed>(endpoint + "?" + params.toString());
@@ -84,6 +90,7 @@ function send() {
         }
         await api(endpoint, {
             channel: props.channel,
+            lesson: props.lesson,
             learner: pending.learner,
             body: pending.text,
             request_id: pending.key,
@@ -91,10 +98,50 @@ function send() {
         text.value = "";
         pending = undefined;
         status.value =
-            props.channel === "messages" ? "أُرسلت الرسالة." : "نُشر الإعلان.";
+            props.channel === "discussion"
+                ? "نُشر التعليق."
+                : props.channel === "messages"
+                  ? "أُرسلت الرسالة."
+                  : "نُشر الإعلان.";
         await load();
     });
 }
+const reportItem = ref<number>();
+const reason = ref("");
+function report() {
+    void run(async () => {
+        await api(endpoint + "/report/" + reportItem.value, {
+            reason: reason.value,
+        });
+        reportItem.value = undefined;
+        reason.value = "";
+        status.value = "استُلم البلاغ.";
+    });
+}
+const groupText = ref("");
+const groupIds = ref<number[]>([]);
+let previousGroup: { signature: string; key: string } | undefined;
+function sendGroup() {
+    void run(async () => {
+        const signature = JSON.stringify([
+            groupText.value,
+            [...groupIds.value].sort(),
+        ]);
+        if (previousGroup?.signature !== signature)
+            previousGroup = { signature, key: crypto.randomUUID() };
+        await api(endpoint + "/group", {
+            learners: groupIds.value,
+            body: groupText.value,
+            request_id: previousGroup.key,
+        });
+        previousGroup = undefined;
+        groupText.value = "";
+        groupIds.value = [];
+        status.value = "أُرسلت الرسالة إلى الطلاب المحددين.";
+        await load();
+    });
+}
+
 onMounted(() => run(() => load()));
 </script>
 
@@ -108,7 +155,13 @@ onMounted(() => run(() => load()));
             <button :disabled="busy" @click="run(() => load())">تحديث</button>
         </div>
         <button v-if="feed" :disabled="busy" @click="run(() => load())">
-            {{ channel === "messages" ? "تحديث الرسائل" : "تحديث الإعلانات" }}
+            {{
+                channel === "discussion"
+                    ? "تحديث النقاش"
+                    : channel === "messages"
+                      ? "تحديث الرسائل"
+                      : "تحديث الإعلانات"
+            }}
         </button>
         <template v-if="feed">
             <template v-if="channel === 'messages' && feed.owner">
@@ -129,6 +182,40 @@ onMounted(() => run(() => load()));
                         </option>
                     </select>
                 </label>
+                <details v-if="feed.writable && feed.learners.length > 1">
+                    <summary>إرسال إلى مجموعة</summary>
+                    <form @submit.prevent="sendGroup">
+                        <p>تصبح الرسالة جزءًا من محادثة كل طالب مع المشرف.</p>
+                        <label v-for="person in feed.learners" :key="person.id"
+                            ><input
+                                v-model="groupIds"
+                                type="checkbox"
+                                :value="person.id"
+                                :disabled="
+                                    busy ||
+                                    (groupIds.length >= 50 &&
+                                        !groupIds.includes(person.id))
+                                "
+                            />
+                            {{ person.name }}</label
+                        >
+                        <label
+                            >رسالة المجموعة<textarea
+                                v-model.trim="groupText"
+                                required
+                                maxlength="3000"
+                                rows="2"
+                            ></textarea>
+                        </label>
+                        <button
+                            :disabled="
+                                busy || groupIds.length < 2 || !groupText
+                            "
+                        >
+                            أرسل للمحددِين
+                        </button>
+                    </form>
+                </details>
                 <p v-if="!feed.learners.length">
                     لا يوجد طلاب نشطون في هذه الغرفة.
                 </p>
@@ -136,7 +223,13 @@ onMounted(() => run(() => load()));
             <p v-if="!feed.writable">الغرفة للقراءة حاليًا.</p>
             <form v-if="canWrite" @submit.prevent="send">
                 <label
-                    >{{ channel === "messages" ? "نص الرسالة" : "نص الإعلان" }}
+                    >{{
+                        channel === "discussion"
+                            ? "نص التعليق"
+                            : channel === "messages"
+                              ? "نص الرسالة"
+                              : "نص الإعلان"
+                    }}
                     <textarea
                         v-model.trim="text"
                         required
@@ -147,7 +240,11 @@ onMounted(() => run(() => load()));
                 </label>
                 <button class="primary" :disabled="busy || !text">
                     {{
-                        channel === "messages" ? "إرسال الرسالة" : "نشر الإعلان"
+                        channel === "discussion"
+                            ? "نشر التعليق"
+                            : channel === "messages"
+                              ? "إرسال الرسالة"
+                              : "نشر الإعلان"
                     }}
                 </button>
             </form>
@@ -155,13 +252,15 @@ onMounted(() => run(() => load()));
                 v-if="
                     !busy &&
                     !feed.items.length &&
-                    (channel === 'announcements' || feed.learner !== null)
+                    (channel !== 'messages' || feed.learner !== null)
                 "
             >
                 {{
-                    channel === "messages"
-                        ? "لا توجد رسائل في هذه المحادثة."
-                        : "لا توجد إعلانات بعد."
+                    channel === "discussion"
+                        ? "لا توجد تعليقات بعد."
+                        : channel === "messages"
+                          ? "لا توجد رسائل في هذه المحادثة."
+                          : "لا توجد إعلانات بعد."
                 }}
             </p>
             <article
@@ -172,6 +271,35 @@ onMounted(() => run(() => load()));
                 <b>{{ item.sender_id === uid ? "أنت" : item.sender }}</b>
                 <small>{{ date(item.created_at) }}</small>
                 <p>{{ item.body }}</p>
+                <button
+                    v-if="reportItem !== item.id"
+                    :disabled="busy"
+                    @click="
+                        reportItem = item.id;
+                        reason = '';
+                    "
+                >
+                    إبلاغ عن هذا المحتوى
+                </button>
+                <form v-else @submit.prevent="report">
+                    <label
+                        >سبب البلاغ<textarea
+                            v-model.trim="reason"
+                            minlength="3"
+                            maxlength="1000"
+                            required
+                            rows="2"
+                        ></textarea>
+                    </label>
+                    <p>يُرفق هذا المحتوى المحدد بالبلاغ.</p>
+                    <div class="row">
+                        <button class="primary" :disabled="busy">
+                            إرسال البلاغ</button
+                        ><button type="button" @click="reportItem = undefined">
+                            إلغاء البلاغ
+                        </button>
+                    </div>
+                </form>
             </article>
             <button
                 v-if="feed.before"

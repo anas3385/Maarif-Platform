@@ -89,6 +89,10 @@ Route::middleware(['auth', 'verified'])->group(function () {
     });
 });
 
+use App\Http\Controllers\AlertPreferencesController;
+use App\Http\Controllers\CommunicationReportController;
+use App\Http\Controllers\CurriculumController;
+use App\Http\Controllers\FollowupController;
 use App\Http\Controllers\LessonEditorController;
 use App\Http\Controllers\ProposalController;
 use App\Http\Controllers\RoomCommunicationController;
@@ -101,6 +105,19 @@ Route::middleware(['auth', 'verified'])->group(function () {
         Route::get('/', [RoomController::class, 'index']);
         Route::get('/rooms/{id}', [RoomController::class, 'view']);
         Route::get('/cover/{room}', [RoomController::class, 'cover']);
+        Route::get('/alert-preferences', [AlertPreferencesController::class, 'show']);
+        Route::post('/alert-preferences', [AlertPreferencesController::class, 'save']);
+        Route::get('/today', [FollowupController::class, 'today']);
+        Route::post('/followup/{room}/acknowledge', [FollowupController::class, 'acknowledge']);
+        Route::get('/followup/{room}', [FollowupController::class, 'room']);
+        Route::post('/followup/{room}/{lesson}', [FollowupController::class, 'update'])->middleware('throttle:30,1,learning-followup');
+        Route::get('/communication-reports', [CommunicationReportController::class, 'index']);
+        Route::post('/communication/{room}/report/{item}', [CommunicationReportController::class, 'store'])->middleware('throttle:10,1,communication-report');
+        Route::get('/curriculum/{room}', [CurriculumController::class, 'index']);
+        Route::post('/curriculum/{room}', [CurriculumController::class, 'store']);
+        Route::post('/curriculum/{room}/prompt', [CurriculumController::class, 'prompt']);
+        Route::post('/curriculum/{room}/{source}/link', [CurriculumController::class, 'link']);
+        Route::post('/communication/{room}/group', [RoomCommunicationController::class, 'group'])->middleware('throttle:10,1,communication-group');
         Route::get('/communication/{room}', [RoomCommunicationController::class, 'index']);
         Route::post('/communication/{room}', [RoomCommunicationController::class, 'store'])->middleware('throttle:30,1,communication');
         Route::prefix('learning/{room}')->group(function () {
@@ -125,7 +142,7 @@ Route::middleware(['auth', 'verified'])->group(function () {
         Route::post('/rooms/{id}/members/{member}', [RoomController::class, 'member']);
         Route::post('/enter', [RoomController::class, 'enter'])->middleware('throttle:20,1,enter');
         Route::post('/read', function () {
-            DB::table('room_alerts')->where('user_id', auth()->id())->whereNull('read_at')->update(['read_at' => now()]);
+            DB::table('room_alerts')->where('user_id', auth()->id())->whereNull('read_at')->where(fn ($q) => $q->whereNull('visible_at')->orWhere('visible_at', '<=', now()))->update(['read_at' => now()]);
 
             return ['ok' => true];
         });
