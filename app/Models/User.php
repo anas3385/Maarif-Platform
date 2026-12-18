@@ -13,7 +13,9 @@ class User extends Authenticatable implements MustVerifyEmail
     /** @use HasFactory<UserFactory> */
     use HasFactory, Notifiable;
 
-    protected $casts = ['preferences' => 'array', 'is_admin' => 'boolean'];
+    protected $attributes = ['account_state' => 'active'];
+
+    protected $casts = ['preferences' => 'array', 'is_admin' => 'boolean', 'last_activity_at' => 'datetime'];
 
     /**
      * The attributes that are mass assignable.

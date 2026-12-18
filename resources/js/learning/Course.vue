@@ -12,6 +12,7 @@ import { api } from "../rooms";
 import Editor from "./Editor.vue";
 import LessonReader from "./LessonReader.vue";
 import RoomCommunication from "../communication/RoomCommunication.vue";
+import GeneralReport from "../communication/GeneralReport.vue";
 import ReviewQueue from "./ReviewQueue.vue";
 import {
     nextLesson,
@@ -170,6 +171,12 @@ onMounted(() => run(load));
                     :view="lesson"
                     :interactive="!owner && plan.active"
                     @refreshed="refreshLesson"
+                />
+                <GeneralReport
+                    v-if="!owner && !preview"
+                    :room-id="roomId"
+                    type="lesson"
+                    :target="lesson.lesson.id"
                 />
                 <button
                     v-if="!preview && !tasks && lesson.lesson.publish_at"

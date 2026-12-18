@@ -1,0 +1,554 @@
+[
+  {
+    "users": 100,
+    "rooms": 10,
+    "path": "/hub/today",
+    "measurements": [
+      {
+        "ms": 24.11,
+        "queries": 10,
+        "bytes": 1346
+      },
+      {
+        "ms": 5.28,
+        "queries": 10,
+        "bytes": 1346
+      },
+      {
+        "ms": 4.48,
+        "queries": 10,
+        "bytes": 1346
+      }
+    ],
+    "peak_php_bytes": 48758784
+  },
+  {
+    "users": 100,
+    "rooms": 10,
+    "path": "/hub/",
+    "measurements": [
+      {
+        "ms": 7.77,
+        "queries": 9,
+        "bytes": 12386
+      },
+      {
+        "ms": 4.62,
+        "queries": 9,
+        "bytes": 12386
+      },
+      {
+        "ms": 5.21,
+        "queries": 9,
+        "bytes": 12386
+      }
+    ],
+    "peak_php_bytes": 48758784
+  },
+  {
+    "users": 100,
+    "rooms": 10,
+    "path": "/hub/communication/1",
+    "measurements": [
+      {
+        "ms": 14.17,
+        "queries": 4,
+        "bytes": 187
+      },
+      {
+        "ms": 3.87,
+        "queries": 4,
+        "bytes": 187
+      },
+      {
+        "ms": 3.21,
+        "queries": 4,
+        "bytes": 187
+      }
+    ],
+    "peak_php_bytes": 50855936
+  },
+  {
+    "users": 100,
+    "rooms": 10,
+    "path": "/hub/followup/1",
+    "measurements": [
+      {
+        "ms": 8.45,
+        "queries": 14,
+        "bytes": 2823
+      },
+      {
+        "ms": 6.76,
+        "queries": 14,
+        "bytes": 2823
+      },
+      {
+        "ms": 6.66,
+        "queries": 14,
+        "bytes": 2823
+      }
+    ],
+    "peak_php_bytes": 50855936
+  },
+  {
+    "users": 100,
+    "rooms": 10,
+    "path": "/hub/learning/1/review",
+    "measurements": [
+      {
+        "ms": 6.22,
+        "queries": 6,
+        "bytes": 2703
+      },
+      {
+        "ms": 4.04,
+        "queries": 6,
+        "bytes": 2703
+      },
+      {
+        "ms": 3.96,
+        "queries": 6,
+        "bytes": 2703
+      }
+    ],
+    "peak_php_bytes": 50855936
+  },
+  {
+    "users": 100,
+    "rooms": 10,
+    "path": "/hub/admin-operations/users",
+    "measurements": [
+      {
+        "ms": 2.94,
+        "queries": 3,
+        "bytes": 7674
+      },
+      {
+        "ms": 2.07,
+        "queries": 3,
+        "bytes": 7674
+      },
+      {
+        "ms": 2.24,
+        "queries": 3,
+        "bytes": 7674
+      }
+    ],
+    "peak_php_bytes": 50855936
+  },
+  {
+    "users": 100,
+    "rooms": 10,
+    "path": "/hub/admin-operations/dashboard",
+    "measurements": [
+      {
+        "ms": 5.95,
+        "queries": 20,
+        "bytes": 1501
+      },
+      {
+        "ms": 5.69,
+        "queries": 20,
+        "bytes": 1501
+      },
+      {
+        "ms": 5.51,
+        "queries": 20,
+        "bytes": 1501
+      }
+    ],
+    "peak_php_bytes": 50855936
+  },
+  {
+    "users": 100,
+    "rooms": 10,
+    "path": "/hub/?admin=1",
+    "measurements": [
+      {
+        "ms": 11.4,
+        "queries": 9,
+        "bytes": 57148
+      },
+      {
+        "ms": 11.33,
+        "queries": 9,
+        "bytes": 57148
+      },
+      {
+        "ms": 9.2,
+        "queries": 9,
+        "bytes": 57148
+      }
+    ],
+    "peak_php_bytes": 50855936
+  },
+  {
+    "users": 1000,
+    "rooms": 100,
+    "path": "/hub/today",
+    "measurements": [
+      {
+        "ms": 16.45,
+        "queries": 10,
+        "bytes": 1351
+      },
+      {
+        "ms": 6.7,
+        "queries": 10,
+        "bytes": 1351
+      },
+      {
+        "ms": 6.85,
+        "queries": 10,
+        "bytes": 1351
+      }
+    ],
+    "peak_php_bytes": 52953088
+  },
+  {
+    "users": 1000,
+    "rooms": 100,
+    "path": "/hub/",
+    "measurements": [
+      {
+        "ms": 8.25,
+        "queries": 9,
+        "bytes": 12465
+      },
+      {
+        "ms": 6.97,
+        "queries": 9,
+        "bytes": 12465
+      },
+      {
+        "ms": 6.89,
+        "queries": 9,
+        "bytes": 12465
+      }
+    ],
+    "peak_php_bytes": 52953088
+  },
+  {
+    "users": 1000,
+    "rooms": 100,
+    "path": "/hub/communication/11",
+    "measurements": [
+      {
+        "ms": 4.83,
+        "queries": 4,
+        "bytes": 194
+      },
+      {
+        "ms": 3.59,
+        "queries": 4,
+        "bytes": 194
+      },
+      {
+        "ms": 3.38,
+        "queries": 4,
+        "bytes": 194
+      }
+    ],
+    "peak_php_bytes": 52953088
+  },
+  {
+    "users": 1000,
+    "rooms": 100,
+    "path": "/hub/followup/11",
+    "measurements": [
+      {
+        "ms": 9.99,
+        "queries": 14,
+        "bytes": 2873
+      },
+      {
+        "ms": 9.35,
+        "queries": 14,
+        "bytes": 2873
+      },
+      {
+        "ms": 11.94,
+        "queries": 14,
+        "bytes": 2873
+      }
+    ],
+    "peak_php_bytes": 52953088
+  },
+  {
+    "users": 1000,
+    "rooms": 100,
+    "path": "/hub/learning/11/review",
+    "measurements": [
+      {
+        "ms": 6.61,
+        "queries": 6,
+        "bytes": 2733
+      },
+      {
+        "ms": 5.06,
+        "queries": 6,
+        "bytes": 2733
+      },
+      {
+        "ms": 4.97,
+        "queries": 6,
+        "bytes": 2733
+      }
+    ],
+    "peak_php_bytes": 52953088
+  },
+  {
+    "users": 1000,
+    "rooms": 100,
+    "path": "/hub/admin-operations/users",
+    "measurements": [
+      {
+        "ms": 3.81,
+        "queries": 3,
+        "bytes": 8663
+      },
+      {
+        "ms": 3.06,
+        "queries": 3,
+        "bytes": 8663
+      },
+      {
+        "ms": 2.97,
+        "queries": 3,
+        "bytes": 8663
+      }
+    ],
+    "peak_php_bytes": 52953088
+  },
+  {
+    "users": 1000,
+    "rooms": 100,
+    "path": "/hub/admin-operations/dashboard",
+    "measurements": [
+      {
+        "ms": 15.07,
+        "queries": 20,
+        "bytes": 1511
+      },
+      {
+        "ms": 8.24,
+        "queries": 20,
+        "bytes": 1511
+      },
+      {
+        "ms": 7.64,
+        "queries": 20,
+        "bytes": 1511
+      }
+    ],
+    "peak_php_bytes": 52953088
+  },
+  {
+    "users": 1000,
+    "rooms": 100,
+    "path": "/hub/?admin=1",
+    "measurements": [
+      {
+        "ms": 57.91,
+        "queries": 9,
+        "bytes": 562430
+      },
+      {
+        "ms": 73.03,
+        "queries": 9,
+        "bytes": 562430
+      },
+      {
+        "ms": 107.23,
+        "queries": 9,
+        "bytes": 562430
+      }
+    ],
+    "peak_php_bytes": 61341696
+  },
+  {
+    "users": 5000,
+    "rooms": 500,
+    "path": "/hub/today",
+    "measurements": [
+      {
+        "ms": 10.26,
+        "queries": 10,
+        "bytes": 1356
+      },
+      {
+        "ms": 5.87,
+        "queries": 10,
+        "bytes": 1356
+      },
+      {
+        "ms": 5.5,
+        "queries": 10,
+        "bytes": 1356
+      }
+    ],
+    "peak_php_bytes": 61341696
+  },
+  {
+    "users": 5000,
+    "rooms": 500,
+    "path": "/hub/",
+    "measurements": [
+      {
+        "ms": 8.19,
+        "queries": 9,
+        "bytes": 12601
+      },
+      {
+        "ms": 7.13,
+        "queries": 9,
+        "bytes": 12601
+      },
+      {
+        "ms": 7.07,
+        "queries": 9,
+        "bytes": 12601
+      }
+    ],
+    "peak_php_bytes": 61341696
+  },
+  {
+    "users": 5000,
+    "rooms": 500,
+    "path": "/hub/communication/111",
+    "measurements": [
+      {
+        "ms": 3.71,
+        "queries": 4,
+        "bytes": 198
+      },
+      {
+        "ms": 3.05,
+        "queries": 4,
+        "bytes": 198
+      },
+      {
+        "ms": 3.04,
+        "queries": 4,
+        "bytes": 198
+      }
+    ],
+    "peak_php_bytes": 61341696
+  },
+  {
+    "users": 5000,
+    "rooms": 500,
+    "path": "/hub/followup/111",
+    "measurements": [
+      {
+        "ms": 8.35,
+        "queries": 14,
+        "bytes": 2910
+      },
+      {
+        "ms": 8.04,
+        "queries": 14,
+        "bytes": 2910
+      },
+      {
+        "ms": 7.74,
+        "queries": 14,
+        "bytes": 2910
+      }
+    ],
+    "peak_php_bytes": 61341696
+  },
+  {
+    "users": 5000,
+    "rooms": 500,
+    "path": "/hub/learning/111/review",
+    "measurements": [
+      {
+        "ms": 5.12,
+        "queries": 6,
+        "bytes": 2756
+      },
+      {
+        "ms": 4.3,
+        "queries": 6,
+        "bytes": 2756
+      },
+      {
+        "ms": 3.99,
+        "queries": 6,
+        "bytes": 2756
+      }
+    ],
+    "peak_php_bytes": 61341696
+  },
+  {
+    "users": 5000,
+    "rooms": 500,
+    "path": "/hub/admin-operations/users",
+    "measurements": [
+      {
+        "ms": 2.94,
+        "queries": 3,
+        "bytes": 8731
+      },
+      {
+        "ms": 2.63,
+        "queries": 3,
+        "bytes": 8731
+      },
+      {
+        "ms": 2.64,
+        "queries": 3,
+        "bytes": 8731
+      }
+    ],
+    "peak_php_bytes": 61341696
+  },
+  {
+    "users": 5000,
+    "rooms": 500,
+    "path": "/hub/admin-operations/dashboard",
+    "measurements": [
+      {
+        "ms": 9.61,
+        "queries": 20,
+        "bytes": 1516
+      },
+      {
+        "ms": 9.56,
+        "queries": 20,
+        "bytes": 1516
+      },
+      {
+        "ms": 9.41,
+        "queries": 20,
+        "bytes": 1516
+      }
+    ],
+    "peak_php_bytes": 61341696
+  },
+  {
+    "users": 5000,
+    "rooms": 500,
+    "path": "/hub/?admin=1",
+    "measurements": [
+      {
+        "ms": 312.81,
+        "queries": 9,
+        "bytes": 2831476
+      },
+      {
+        "ms": 205.03,
+        "queries": 9,
+        "bytes": 2831476
+      },
+      {
+        "ms": 215.52,
+        "queries": 9,
+        "bytes": 2831476
+      }
+    ],
+    "peak_php_bytes": 93540352
+  }
+]

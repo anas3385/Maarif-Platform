@@ -125,8 +125,10 @@ class RoomController
             $room = Room::lockForUpdate()->findOrFail($id);
             $action = $d['state'];
             $next = $action;
+            abort_if($room->admin_hold && ! $this->admin() && $action !== 'requestClose', 403, 'الغرفة موقوفة بقرار إداري.');
             if (in_array($action, ['closed', 'reopen'])) {
                 abort_unless($this->admin(), 403);
+                abort_if($action === 'reopen' && $room->owner->account_state === 'suspended', 409);
             } else {
                 $this->owner($room);
             }
@@ -142,6 +144,9 @@ class RoomController
                 abort_unless(RoomState::from($room->state)->allows($next), 409);
                 abort_if($next === 'active' && empty($room->settings['intro']), 422, 'انشر المقدمة أولاً');
                 $room->state = $next;
+                if ($action === 'reopen') {
+                    $room->admin_hold = false;
+                }
                 $room->resume_at = $next === 'paused' ? ($d['resume_at'] ?? null) : null;
                 if (in_array($next, ['closed', 'completed'])) {
                     $room->closing = false;

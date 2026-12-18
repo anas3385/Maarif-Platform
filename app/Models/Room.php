@@ -13,7 +13,7 @@ class Room extends Model
 
     protected $guarded = ['id'];
 
-    protected $casts = ['data' => 'array', 'settings' => 'array', 'closing' => 'boolean'];
+    protected $casts = ['data' => 'array', 'settings' => 'array', 'closing' => 'boolean', 'admin_hold' => 'boolean'];
 
     protected $hidden = ['cover'];
 

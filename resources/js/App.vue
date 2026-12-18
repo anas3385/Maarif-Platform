@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import Rooms from "./Rooms.vue";
+import Operations from "./admin/Operations.vue";
 import TodayFollowup from "./followup/Today.vue";
 import { Head, Link, useForm, usePage, router } from "@inertiajs/vue3";
 import { ref, watch, computed } from "vue";
@@ -282,6 +283,7 @@ const notes: Record<string, string> = {
                 {{ s }}<b>{{ [total, verified, count][i] }}</b>
             </div>
         </section>
+        <Operations />
         <article class="card">
             <h2>أحدث رسائل التواصل</h2>
             <p v-if="!count">لم تصل رسائل بعد.</p>
