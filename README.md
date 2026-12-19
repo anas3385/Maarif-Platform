@@ -29,7 +29,7 @@
 
 ### تشغيل بيئة تطوير معزولة
 
-PHP 8.4 مع PDO MySQL وملحقات Laravel وDOM وXML وmbstring وfileinfo وintl، وComposer 2 وNode 24 وMySQL 8.4. أنشئ قواعد مستقلة باسم nebras وnebras_test وnebras_browser. لا تستخدم بيانات تشغيلية في قواعد الاختبار.
+PHP 8.3 (الحد الأدنى `^8.3`؛ تُحَل اعتماديات Composer على منصة PHP 8.3.0 عبر `config.platform`، انظر [تقرير توافق PHP 8.3](docs/reports/PHP83-COMPATIBILITY.md)) مع PDO MySQL وملحقات Laravel وDOM وXML وmbstring وfileinfo وintl، وComposer 2 وNode 24 وMySQL 8.4. أنشئ قواعد مستقلة باسم nebras وnebras_test وnebras_browser. لا تستخدم بيانات تشغيلية في قواعد الاختبار.
 
 ```sh
 cp .env.example .env
