@@ -157,8 +157,16 @@ export const labels: Data = {
     member_rejected: "رفض عضوية",
     member_cancelled: "سحب طلب الانضمام",
 };
+// Timestamps from DB::table arrive as "Y-m-d H:i:s" in UTC without a zone;
+// model dates arrive as ISO with "Z". Both must be read as UTC, as in
+// RoomFollowup, so the device shows its own local day.
+export function instant(v: string) {
+    if (/^\d{4}-\d\d-\d\d$/.test(v)) return new Date(v + "T00:00:00");
+    const iso = v.replace(" ", "T");
+    return new Date(/(Z|[+-]\d\d:?\d\d)$/i.test(iso) ? iso : iso + "Z");
+}
 export const date = (v?: string) =>
-    v ? new Date(v.replace(" ", "T")).toLocaleDateString("ar-EG") : "—";
+    v ? instant(v).toLocaleDateString("ar-EG") : "—";
 export const duration = (d: Data) =>
     d.schedule === "timed" ? d.start + " ← " + d.end : "خطة مفتوحة";
 export function pick<T>(items: T[], search: string) {
