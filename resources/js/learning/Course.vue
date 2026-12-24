@@ -66,6 +66,10 @@ const icons = {
     available: BookOpen,
 };
 const canEdit = computed(() => props.owner && plan.value?.editable);
+// A lesson refresh requested while another operation runs is queued, not
+// dropped: otherwise the reader keeps showing a response that predates the
+// learner's submission.
+let refreshQueued = false;
 async function run(operation: () => Promise<void>) {
     if (busy.value) return;
     busy.value = true;
@@ -76,6 +80,10 @@ async function run(operation: () => Promise<void>) {
         error.value = (problem as Error).message;
     } finally {
         busy.value = false;
+        if (refreshQueued) {
+            refreshQueued = false;
+            refreshLesson();
+        }
     }
 }
 async function load() {
@@ -127,6 +135,11 @@ function move(
     });
 }
 function refreshLesson() {
+    if (!lesson.value) return;
+    if (busy.value) {
+        refreshQueued = true;
+        return;
+    }
     void run(async () => {
         lesson.value = await api<LessonView>(
             endpoint + "/lessons/" + lesson.value!.lesson.id,
