@@ -155,6 +155,17 @@ test("J23 five rooms, recovery, supervisor matrix and extension", async ({
     await expect(owner.locator(".hub").getByRole("alert")).toHaveCount(0);
     await shot(owner, "preparation");
     await btn(owner, "الخطة").click();
+    // NB-UAT-01 UAT-009: the supervisor reads the lesson discussion from the preview.
+    await owner
+        .locator(".course-unit li")
+        .filter({ hasText: "استرجاع الفكرة" })
+        .getByRole("button", { name: "معاينة كطالب" })
+        .click();
+    await btn(owner, "نقاش الدرس").click();
+    await expect(owner.locator(".room-communication")).toContainText(
+        "أعيد شرح القاعدة بمثال آخر.",
+    );
+    await btn(owner, "العودة إلى الخطة").click();
     await btn(owner, "أضف درسًا").click();
     await owner.getByText("لصق مسودة التحضير", { exact: true }).click();
     await owner.getByLabel("ناتج التحضير").fill(

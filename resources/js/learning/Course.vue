@@ -191,8 +191,13 @@ onMounted(() => run(load));
                     type="lesson"
                     :target="lesson.lesson.id"
                 />
+                <!-- The supervisor always opens lessons in preview; the discussion stays open to them. -->
                 <button
-                    v-if="!preview && !tasks && lesson.lesson.publish_at"
+                    v-if="
+                        (!preview || owner) &&
+                        !tasks &&
+                        lesson.lesson.publish_at
+                    "
                     :aria-expanded="discussion"
                     @click="discussion = !discussion"
                 >
