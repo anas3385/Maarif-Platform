@@ -67,6 +67,11 @@ test("J23 five rooms, recovery, supervisor matrix and extension", async ({
         .filter({ hasText: "غرفة المتابعة" })
         .getByRole("link", { name: "متابعة الغرفة" })
         .click();
+    // NB-UAT-01 UAT-005: members reach their follow-up from the room tabs too.
+    await expect(btn(student, "المتابعة")).toHaveAttribute(
+        "aria-pressed",
+        "true",
+    );
     await btn(student, "استرجاع الفكرة · متأخر").click();
     await btn(student, "طلب تمديد").click();
     await expect(student.locator(".followup-panel")).toContainText(

@@ -787,6 +787,7 @@ onMounted(() =>
                                 (!admin &&
                                     [
                                         'tasks',
+                                        'followup',
                                         'messages',
                                         'announcements',
                                     ].includes(k)) ||
