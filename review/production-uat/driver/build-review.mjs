@@ -134,7 +134,7 @@ const kpis = [
   [D.results.length, "اختبار مخطط"], [executed, "منفذ"], [counts.pass || 0, "ناجح"], [counts.fail || 0, "فاشل"], [counts.blocked || 0, "متعذر"],
   [executed ? Math.round((100 * (counts.pass || 0)) / executed) + "٪" : "—", "نسبة النجاح من المنفذ"],
   [D.viewports.length, "شاشة بسبعة مقاسات"], [D.gallery.length, "صورة فعلية"],
-  [D.people.length - 1, "حسابًا تجريبيًا"], [D.rooms.length, "غرف"], [D.census.lessons ?? D.rooms.reduce((n, r) => n + r.lessons, 0), "درسًا"], [D.census.attempts ?? "—", "محاولة تطبيق واختبار"],
+  [D.people.length - 1, "حسابًا تجريبيًا"], [D.rooms.length, "غرف"], [D.census.lessons ?? D.rooms.reduce((n, r) => n + r.lessons, 0), "درسًا"], [D.census.attempts ?? "—", "تطبيقًا مسلّمًا (لوحة الإدارة)"],
   [D.issues.length, "مشكلة مسجلة"], [sev.P0 || 0, "مشكلات P0"], [sev.P1 || 0, "مشكلات P1"], [sev.P2 || 0, "مشكلات P2"], [sev.P3 || 0, "مشكلات P3"],
 ];
 $("kpis").innerHTML = kpis.map(([v, l]) => '<div class="kpi"><b>' + esc(v) + "</b><span>" + esc(l) + "</span></div>").join("");
