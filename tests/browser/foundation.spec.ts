@@ -95,6 +95,12 @@ test("J20 RTL layouts and account journey", async ({ page }) => {
         await i.fill("new-example-456");
     await click();
     await page.waitForURL("**/login", { timeout: 5000 });
+    // NB-UAT-01 UAT-001: a failed login keeps the email and shows the server error.
+    await page.locator("input[type=email]").fill(email);
+    await page.locator("input[type=password]").fill("wrong-example-0");
+    await click();
+    await expect(page.getByRole("alert")).toContainText("غير صحيحة");
+    await expect(page.locator("input[type=email]")).toHaveValue(email);
     execFileSync("php", ["artisan", "nebras:admin", email], { input: "yes\n" });
     await page.locator("input[type=email]").fill(email);
     await page.locator("input[type=password]").fill("new-example-456");

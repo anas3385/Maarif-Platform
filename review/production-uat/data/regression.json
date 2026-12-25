@@ -1,0 +1,12 @@
+{
+  "Pest (PHP 8.3.38، قاعدة nebras_test)": "51 ناجحًا، 3 متخطاة (توسع اختياري)، 374 تأكيدًا",
+  "PHPStan (المستوى 5)": "لا أخطاء",
+  "Pint": "ناجح",
+  "Vitest": "8 من 8 (منها اختبار جديد لمحلل الصفحات وآخر لتواريخ UTC)",
+  "ESLint وPrettier": "ناجح",
+  "npm run build (vue-tsc + Vite)": "ناجح",
+  "Playwright foundation + rooms (J01–J20)": "20 من 20، منها خطوة الدخول الخاطئ الجديدة (UAT-001)",
+  "Playwright learning (J21)": "1 من 1",
+  "Playwright communication + followup (J22، J23)": "2 من 2، منها تبويب المتابعة (UAT-005) ونقاش المشرف (UAT-009)",
+  "Playwright release (J24)": "1 من 1"
+}
