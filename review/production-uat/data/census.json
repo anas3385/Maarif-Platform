@@ -1,0 +1,87 @@
+{
+  "rooms": {
+    "web": {
+      "name": "UAT أساسيات البرمجة وتطوير الويب",
+      "state": "active",
+      "members": 6,
+      "capacity": 30,
+      "units": 5,
+      "lessons": 8,
+      "published": 5,
+      "scheduled": 1,
+      "drafts": 2,
+      "completedCells": 6
+    },
+    "math": {
+      "name": "UAT الرياضيات التطبيقية",
+      "state": "active",
+      "members": 4,
+      "capacity": 20,
+      "units": 4,
+      "lessons": 5,
+      "published": 5,
+      "scheduled": 0,
+      "drafts": 0,
+      "completedCells": 5
+    },
+    "english": {
+      "name": "UAT اللغة الإنجليزية للمبتدئين",
+      "state": "active",
+      "members": 4,
+      "capacity": 15,
+      "units": 4,
+      "lessons": 5,
+      "published": 4,
+      "scheduled": 1,
+      "drafts": 0,
+      "completedCells": 8
+    },
+    "circle": {
+      "name": "UAT حلقة مهارات المذاكرة",
+      "state": "active",
+      "members": 3,
+      "capacity": 3,
+      "units": 2,
+      "lessons": 2,
+      "published": 2,
+      "scheduled": 0,
+      "drafts": 0,
+      "completedCells": 4
+    }
+  },
+  "lessons": 20,
+  "dashboard": {
+    "metrics": {
+      "الحسابات": 17,
+      "الطلاب": 12,
+      "المشرفون": 4,
+      "النشطون في الفترة": 17,
+      "بلا نشاط مسجل في الفترة": 0,
+      "العضويات النشطة": 17,
+      "الغرف": 4,
+      "نشطة": 4,
+      "متوقفة": 0,
+      "مكتملة": 0,
+      "مغلقة": 0,
+      "طلبات إنشاء/تعديل": 7,
+      "طلبات تنتظر قراراً": 0,
+      "دروس منشورة": 16,
+      "تطبيقات خلال الفترة": 18,
+      "تطبيقات تنتظر التقييم": 6,
+      "بلاغات مفتوحة": 0,
+      "تصعيدات بلا رد": 0
+    },
+    "operations": {
+      "database": "connected",
+      "pending_jobs": 0,
+      "failed_jobs": 0,
+      "last_scheduler": "2026-12-25T00:05:21+00:00",
+      "last_worker": "2026-12-25T00:05:24+00:00",
+      "backup": "2026-12-24T23:52:05+00:00",
+      "version": "v0.5.0-candidate",
+      "disk_free_bytes": 78502899712
+    }
+  },
+  "users": 17,
+  "attempts": 18
+}

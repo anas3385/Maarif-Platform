@@ -1,0 +1,6 @@
+# Local run state (invite codes, session-bound data) and debug captures stay out of git.
+state.json
+browser-events.json
+fail-*.png
+diag-*.png
+.phase1-done

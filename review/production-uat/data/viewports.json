@@ -1,0 +1,2108 @@
+{
+  "pub-home": {
+    "title": "الصفحة الرئيسية",
+    "role": "زائر",
+    "group": "الصفحات العامة",
+    "problems": [],
+    "results": {
+      "360": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "نتعلّم معاً | نبراس"
+      },
+      "390": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "نتعلّم معاً | نبراس"
+      },
+      "430": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "نتعلّم معاً | نبراس"
+      },
+      "768": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "نتعلّم معاً | نبراس"
+      },
+      "1024": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "نتعلّم معاً | نبراس"
+      },
+      "1366": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "نتعلّم معاً | نبراس"
+      },
+      "1920": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "نتعلّم معاً | نبراس"
+      }
+    }
+  },
+  "pub-join": {
+    "title": "إنشاء حساب",
+    "role": "زائر",
+    "group": "الصفحات العامة",
+    "problems": [],
+    "results": {
+      "360": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "أنشئ حسابك | نبراس"
+      },
+      "390": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "أنشئ حسابك | نبراس"
+      },
+      "430": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "أنشئ حسابك | نبراس"
+      },
+      "768": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "أنشئ حسابك | نبراس"
+      },
+      "1024": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "أنشئ حسابك | نبراس"
+      },
+      "1366": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "أنشئ حسابك | نبراس"
+      },
+      "1920": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "أنشئ حسابك | نبراس"
+      }
+    }
+  },
+  "pub-login": {
+    "title": "تسجيل الدخول",
+    "role": "زائر",
+    "group": "الصفحات العامة",
+    "problems": [],
+    "results": {
+      "360": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "أهلاً بعودتك | نبراس"
+      },
+      "390": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "أهلاً بعودتك | نبراس"
+      },
+      "430": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "أهلاً بعودتك | نبراس"
+      },
+      "768": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "أهلاً بعودتك | نبراس"
+      },
+      "1024": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "أهلاً بعودتك | نبراس"
+      },
+      "1366": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "أهلاً بعودتك | نبراس"
+      },
+      "1920": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "أهلاً بعودتك | نبراس"
+      }
+    }
+  },
+  "pub-contact": {
+    "title": "تواصل معنا",
+    "role": "زائر",
+    "group": "الصفحات العامة",
+    "problems": [],
+    "results": {
+      "360": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "تواصل معنا | نبراس"
+      },
+      "390": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "تواصل معنا | نبراس"
+      },
+      "430": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "تواصل معنا | نبراس"
+      },
+      "768": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "تواصل معنا | نبراس"
+      },
+      "1024": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "تواصل معنا | نبراس"
+      },
+      "1366": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "تواصل معنا | نبراس"
+      },
+      "1920": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "تواصل معنا | نبراس"
+      }
+    }
+  },
+  "pub-forgot": {
+    "title": "استعادة كلمة المرور",
+    "role": "زائر",
+    "group": "الصفحات العامة",
+    "problems": [],
+    "results": {
+      "360": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "استعادة الحساب | نبراس"
+      },
+      "390": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "استعادة الحساب | نبراس"
+      },
+      "430": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "استعادة الحساب | نبراس"
+      },
+      "768": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "استعادة الحساب | نبراس"
+      },
+      "1024": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "استعادة الحساب | نبراس"
+      },
+      "1366": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "استعادة الحساب | نبراس"
+      },
+      "1920": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "استعادة الحساب | نبراس"
+      }
+    }
+  },
+  "adm-requests-matrix": {
+    "title": "طلبات الغرف (الإدارة)",
+    "role": "الإدارة",
+    "group": "مراجعة الطلبات",
+    "problems": [],
+    "results": {
+      "360": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "إدارة الغرف | نبراس"
+      },
+      "390": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "إدارة الغرف | نبراس"
+      },
+      "430": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "إدارة الغرف | نبراس"
+      },
+      "768": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "إدارة الغرف | نبراس"
+      },
+      "1024": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "إدارة الغرف | نبراس"
+      },
+      "1366": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "إدارة الغرف | نبراس"
+      },
+      "1920": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "إدارة الغرف | نبراس"
+      }
+    }
+  },
+  "sup-room-main": {
+    "title": "الغرفة لدى المشرف",
+    "role": "مشرف",
+    "group": "تجهيز الغرف",
+    "problems": [],
+    "results": {
+      "360": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "390": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "430": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "768": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "1024": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "1366": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "1920": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      }
+    }
+  },
+  "sup-plan-matrix": {
+    "title": "خطة الدروس لدى المشرف",
+    "role": "مشرف",
+    "group": "المحتوى التعليمي",
+    "problems": [],
+    "results": {
+      "360": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "390": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "430": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "768": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "1024": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "1366": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "1920": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      }
+    }
+  },
+  "sup-settings-matrix": {
+    "title": "إعدادات الغرفة",
+    "role": "مشرف",
+    "group": "تجهيز الغرف",
+    "problems": [],
+    "results": {
+      "360": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "390": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "430": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "768": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "1024": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "1366": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "1920": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      }
+    }
+  },
+  "stu-rooms-matrix": {
+    "title": "غرفي (طالب)",
+    "role": "طالب",
+    "group": "الانضمام",
+    "problems": [],
+    "results": {
+      "360": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "390": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "430": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "768": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "1024": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "1366": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "1920": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      }
+    }
+  },
+  "stu-invite-matrix": {
+    "title": "الانضمام برمز",
+    "role": "طالب",
+    "group": "الانضمام",
+    "problems": [],
+    "results": {
+      "360": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "390": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "430": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "768": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "1024": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "1366": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "1920": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      }
+    }
+  },
+  "sup-members-matrix": {
+    "title": "أعضاء الغرفة (مشرف)",
+    "role": "مشرف",
+    "group": "الأعضاء",
+    "problems": [],
+    "results": {
+      "360": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "390": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "430": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "768": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "1024": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "1366": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "1920": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      }
+    }
+  },
+  "sup-invites-matrix": {
+    "title": "الدعوات (مشرف)",
+    "role": "مشرف",
+    "group": "الدعوات",
+    "problems": [],
+    "results": {
+      "360": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "390": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "430": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "768": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "1024": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "1366": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "1920": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      }
+    }
+  },
+  "stu-lesson-matrix": {
+    "title": "صفحة الدرس (طالب)",
+    "role": "طالب",
+    "group": "التعلم",
+    "problems": [],
+    "results": {
+      "360": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "390": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "430": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "768": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "1024": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "1366": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "1920": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      }
+    }
+  },
+  "stu-plan-matrix": {
+    "title": "خطة الغرفة (طالب)",
+    "role": "طالب",
+    "group": "التعلم",
+    "problems": [],
+    "results": {
+      "360": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "390": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "430": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "768": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "1024": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "1366": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "1920": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      }
+    }
+  },
+  "stu-followup-matrix": {
+    "title": "متابعتي (طالب)",
+    "role": "طالب",
+    "group": "المتابعة",
+    "problems": [],
+    "results": {
+      "360": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "390": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "430": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "768": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "1024": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "1366": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "1920": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      }
+    }
+  },
+  "stu-today-matrix": {
+    "title": "لوحة اليوم (طالب)",
+    "role": "طالب",
+    "group": "المتابعة",
+    "problems": [],
+    "results": {
+      "360": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "اليوم | نبراس"
+      },
+      "390": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "اليوم | نبراس"
+      },
+      "430": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "اليوم | نبراس"
+      },
+      "768": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "اليوم | نبراس"
+      },
+      "1024": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "اليوم | نبراس"
+      },
+      "1366": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "اليوم | نبراس"
+      },
+      "1920": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "اليوم | نبراس"
+      }
+    }
+  },
+  "sup-matrix-matrix": {
+    "title": "مصفوفة المتابعة (مشرف)",
+    "role": "مشرف",
+    "group": "المتابعة",
+    "problems": [],
+    "results": {
+      "360": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "390": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "430": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "768": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "1024": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "1366": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "1920": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      }
+    }
+  },
+  "sup-review-matrix": {
+    "title": "قائمة التصحيح (مشرف)",
+    "role": "مشرف",
+    "group": "التصحيح",
+    "problems": [],
+    "results": {
+      "360": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "390": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "430": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "768": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "1024": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "1366": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "1920": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      }
+    }
+  },
+  "stu-messages-matrix": {
+    "title": "المراسلة (طالب)",
+    "role": "طالب",
+    "group": "المراسلة",
+    "problems": [],
+    "results": {
+      "360": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "390": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "430": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "768": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "1024": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "1366": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "1920": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      }
+    }
+  },
+  "stu-discussion-matrix": {
+    "title": "نقاش الدرس (طالب)",
+    "role": "طالب",
+    "group": "النقاش",
+    "problems": [],
+    "results": {
+      "360": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "390": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "430": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "768": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "1024": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "1366": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "1920": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      }
+    }
+  },
+  "sup-messages-matrix": {
+    "title": "المراسلة (مشرف)",
+    "role": "مشرف",
+    "group": "المراسلة",
+    "problems": [],
+    "results": {
+      "360": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "390": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "430": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "768": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "1024": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "1366": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "1920": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      }
+    }
+  },
+  "adm-overview-matrix": {
+    "title": "لوحة الإدارة",
+    "role": "الإدارة",
+    "group": "الإدارة المركزية",
+    "problems": [],
+    "results": {
+      "360": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "الإدارة | نبراس"
+      },
+      "390": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "الإدارة | نبراس"
+      },
+      "430": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "الإدارة | نبراس"
+      },
+      "768": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "الإدارة | نبراس"
+      },
+      "1024": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "الإدارة | نبراس"
+      },
+      "1366": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "الإدارة | نبراس"
+      },
+      "1920": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "الإدارة | نبراس"
+      }
+    }
+  },
+  "adm-users-matrix": {
+    "title": "دليل الحسابات",
+    "role": "الإدارة",
+    "group": "الإدارة المركزية",
+    "problems": [],
+    "results": {
+      "360": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "الإدارة | نبراس"
+      },
+      "390": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "الإدارة | نبراس"
+      },
+      "430": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "الإدارة | نبراس"
+      },
+      "768": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "الإدارة | نبراس"
+      },
+      "1024": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "الإدارة | نبراس"
+      },
+      "1366": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "الإدارة | نبراس"
+      },
+      "1920": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "الإدارة | نبراس"
+      }
+    }
+  },
+  "adm-reports-matrix": {
+    "title": "البلاغات",
+    "role": "الإدارة",
+    "group": "البلاغات",
+    "problems": [],
+    "results": {
+      "360": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "إدارة الغرف | نبراس"
+      },
+      "390": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "إدارة الغرف | نبراس"
+      },
+      "430": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "إدارة الغرف | نبراس"
+      },
+      "768": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "إدارة الغرف | نبراس"
+      },
+      "1024": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "إدارة الغرف | نبراس"
+      },
+      "1366": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "إدارة الغرف | نبراس"
+      },
+      "1920": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "إدارة الغرف | نبراس"
+      }
+    }
+  },
+  "adm-rooms-matrix": {
+    "title": "دليل الغرف",
+    "role": "الإدارة",
+    "group": "الغرف",
+    "problems": [],
+    "results": {
+      "360": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "إدارة الغرف | نبراس"
+      },
+      "390": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "إدارة الغرف | نبراس"
+      },
+      "430": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "إدارة الغرف | نبراس"
+      },
+      "768": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "إدارة الغرف | نبراس"
+      },
+      "1024": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "إدارة الغرف | نبراس"
+      },
+      "1366": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "إدارة الغرف | نبراس"
+      },
+      "1920": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "إدارة الغرف | نبراس"
+      }
+    }
+  },
+  "stu-long-content": {
+    "title": "نقاش بمحتوى طويل ورابط طويل",
+    "role": "طالب",
+    "group": "النقاش",
+    "problems": [],
+    "results": {
+      "360": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "390": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "430": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "768": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "1024": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "1366": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      },
+      "1920": {
+        "dir": "rtl",
+        "lang": "ar",
+        "overflow": 0,
+        "font": "\"IBM Plex Sans Arabic\", sans-serif",
+        "fontReady": true,
+        "small": [],
+        "outside": [],
+        "title": "غرفي | نبراس"
+      }
+    }
+  }
+}

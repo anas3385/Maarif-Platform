@@ -1,0 +1,1379 @@
+{
+  "acc-resend-admin": {
+    "file": "images/acc-resend-admin.jpg",
+    "title": "إعادة إرسال رابط التفعيل",
+    "width": 1366,
+    "role": "admin",
+    "group": "الحسابات",
+    "journey": "A01",
+    "at": "2026-12-24T22:12:25.868Z"
+  },
+  "acc-join-khalid": {
+    "file": "images/acc-join-khalid.jpg",
+    "title": "إنشاء حساب جديد بالبيانات (كلمة المرور محجوبة)",
+    "width": 1366,
+    "role": "supervisor",
+    "group": "الحسابات",
+    "journey": "A01",
+    "at": "2026-12-24T22:12:29.955Z"
+  },
+  "acc-verify-khalid": {
+    "file": "images/acc-verify-khalid.jpg",
+    "title": "شاشة انتظار توثيق البريد",
+    "width": 1366,
+    "role": "supervisor",
+    "group": "الحسابات",
+    "journey": "A01",
+    "at": "2026-12-24T22:12:32.030Z"
+  },
+  "acc-start-khalid": {
+    "file": "images/acc-start-khalid.jpg",
+    "title": "بدء الاستخدام بعد التوثيق",
+    "width": 1366,
+    "role": "supervisor",
+    "group": "الحسابات",
+    "journey": "A01",
+    "at": "2026-12-24T22:12:33.810Z"
+  },
+  "acc-today-khalid": {
+    "file": "images/acc-today-khalid.jpg",
+    "title": "لوحة اليوم بعد إكمال الملف",
+    "width": 1366,
+    "role": "supervisor",
+    "group": "الحسابات",
+    "journey": "A01",
+    "at": "2026-12-24T22:12:35.060Z"
+  },
+  "acc-join-sara": {
+    "file": "images/acc-join-sara.jpg",
+    "title": "إنشاء حساب جديد بالبيانات (كلمة المرور محجوبة)",
+    "width": 390,
+    "role": "student",
+    "group": "الحسابات",
+    "journey": "A01",
+    "at": "2026-12-24T22:12:50.346Z"
+  },
+  "acc-verify-sara": {
+    "file": "images/acc-verify-sara.jpg",
+    "title": "شاشة انتظار توثيق البريد",
+    "width": 390,
+    "role": "student",
+    "group": "الحسابات",
+    "journey": "A01",
+    "at": "2026-12-24T22:12:52.365Z"
+  },
+  "acc-start-sara": {
+    "file": "images/acc-start-sara.jpg",
+    "title": "بدء الاستخدام بعد التوثيق",
+    "width": 390,
+    "role": "student",
+    "group": "الحسابات",
+    "journey": "A01",
+    "at": "2026-12-24T22:12:54.135Z"
+  },
+  "acc-today-sara": {
+    "file": "images/acc-today-sara.jpg",
+    "title": "لوحة اليوم بعد إكمال الملف",
+    "width": 390,
+    "role": "student",
+    "group": "الحسابات",
+    "journey": "A01",
+    "at": "2026-12-24T22:12:55.480Z"
+  },
+  "acc-forgot": {
+    "file": "images/acc-forgot.jpg",
+    "title": "طلب رابط استعادة كلمة المرور",
+    "width": 360,
+    "role": "طالب",
+    "group": "الحسابات",
+    "journey": "A05",
+    "at": "2026-12-24T22:21:54.795Z"
+  },
+  "acc-profile": {
+    "file": "images/acc-profile.jpg",
+    "title": "الملف الشخصي مع الصورة والاختصاص",
+    "width": 390,
+    "role": "طالب",
+    "group": "الحسابات",
+    "journey": "A06",
+    "at": "2026-12-24T22:22:10.102Z"
+  },
+  "pub-home-m": {
+    "file": "images/pub-home-m.jpg",
+    "title": "الصفحة الرئيسية · هاتف 390",
+    "width": 390,
+    "role": "زائر",
+    "group": "الصفحات العامة",
+    "journey": "V01",
+    "at": "2026-12-24T22:22:12.653Z"
+  },
+  "pub-home-d": {
+    "file": "images/pub-home-d.jpg",
+    "title": "الصفحة الرئيسية · حاسوب 1366",
+    "width": 1366,
+    "role": "زائر",
+    "group": "الصفحات العامة",
+    "journey": "V01",
+    "at": "2026-12-24T22:22:14.066Z"
+  },
+  "pub-join-m": {
+    "file": "images/pub-join-m.jpg",
+    "title": "إنشاء حساب · هاتف 390",
+    "width": 390,
+    "role": "زائر",
+    "group": "الصفحات العامة",
+    "journey": "V01",
+    "at": "2026-12-24T22:22:16.545Z"
+  },
+  "pub-join-d": {
+    "file": "images/pub-join-d.jpg",
+    "title": "إنشاء حساب · حاسوب 1366",
+    "width": 1366,
+    "role": "زائر",
+    "group": "الصفحات العامة",
+    "journey": "V01",
+    "at": "2026-12-24T22:22:17.973Z"
+  },
+  "pub-contact-m": {
+    "file": "images/pub-contact-m.jpg",
+    "title": "تواصل معنا · هاتف 390",
+    "width": 390,
+    "role": "زائر",
+    "group": "الصفحات العامة",
+    "journey": "V01",
+    "at": "2026-12-24T22:22:23.695Z"
+  },
+  "pub-contact-d": {
+    "file": "images/pub-contact-d.jpg",
+    "title": "تواصل معنا · حاسوب 1366",
+    "width": 1366,
+    "role": "زائر",
+    "group": "الصفحات العامة",
+    "journey": "V01",
+    "at": "2026-12-24T22:22:25.101Z"
+  },
+  "acc-join-errors": {
+    "file": "images/acc-join-errors.jpg",
+    "title": "رسائل التحقق عند التسجيل ببريد مستخدم وكلمة مرور قصيرة",
+    "width": 360,
+    "role": "طالب",
+    "group": "الحسابات",
+    "journey": "A03",
+    "at": "2026-12-24T22:21:45.464Z"
+  },
+  "acc-login-error": {
+    "file": "images/acc-login-error.jpg",
+    "title": "رسالة خطأ بيانات الدخول",
+    "width": 390,
+    "role": "طالب",
+    "group": "الحسابات",
+    "journey": "A04",
+    "at": "2026-12-24T22:21:48.281Z"
+  },
+  "sup-hub-empty": {
+    "file": "images/sup-hub-empty.jpg",
+    "title": "غرفي للمشرف قبل أي طلب (حالة فارغة)",
+    "width": 1366,
+    "role": "مشرف",
+    "group": "طلبات الغرف",
+    "journey": "R01",
+    "at": "2026-12-24T22:24:17.833Z"
+  },
+  "sup-request-draft": {
+    "file": "images/sup-request-draft.jpg",
+    "title": "طلب محفوظ كمسودة في «طلباتي»",
+    "width": 1366,
+    "role": "مشرف",
+    "group": "طلبات الغرف",
+    "journey": "R01",
+    "at": "2026-12-24T22:24:23.195Z"
+  },
+  "sup-request-step1": {
+    "file": "images/sup-request-step1.jpg",
+    "title": "طلب غرفة · الخطوة 1 من 4",
+    "width": 1366,
+    "role": "مشرف",
+    "group": "طلبات الغرف",
+    "journey": "R01",
+    "at": "2026-12-24T22:24:23.889Z"
+  },
+  "sup-request-step2": {
+    "file": "images/sup-request-step2.jpg",
+    "title": "طلب غرفة · الخطوة 2 من 4",
+    "width": 1366,
+    "role": "مشرف",
+    "group": "طلبات الغرف",
+    "journey": "R01",
+    "at": "2026-12-24T22:24:25.241Z"
+  },
+  "sup-request-step3": {
+    "file": "images/sup-request-step3.jpg",
+    "title": "طلب غرفة · الخطوة 3 من 4",
+    "width": 1366,
+    "role": "مشرف",
+    "group": "طلبات الغرف",
+    "journey": "R01",
+    "at": "2026-12-24T22:24:26.593Z"
+  },
+  "sup-request-step4": {
+    "file": "images/sup-request-step4.jpg",
+    "title": "طلب غرفة · مراجعة الطلب قبل الإرسال",
+    "width": 1366,
+    "role": "مشرف",
+    "group": "طلبات الغرف",
+    "journey": "R01",
+    "at": "2026-12-24T22:24:27.930Z"
+  },
+  "stu-request-step1": {
+    "file": "images/stu-request-step1.jpg",
+    "title": "طلب غرفة · الخطوة 1 من 4",
+    "width": 360,
+    "role": "مشرف",
+    "group": "طلبات الغرف",
+    "journey": "R03",
+    "at": "2026-12-24T22:24:55.592Z"
+  },
+  "stu-request-step2": {
+    "file": "images/stu-request-step2.jpg",
+    "title": "طلب غرفة · الخطوة 2 من 4",
+    "width": 360,
+    "role": "مشرف",
+    "group": "طلبات الغرف",
+    "journey": "R03",
+    "at": "2026-12-24T22:24:56.879Z"
+  },
+  "stu-request-step3": {
+    "file": "images/stu-request-step3.jpg",
+    "title": "طلب غرفة · الخطوة 3 من 4",
+    "width": 360,
+    "role": "مشرف",
+    "group": "طلبات الغرف",
+    "journey": "R03",
+    "at": "2026-12-24T22:24:58.216Z"
+  },
+  "stu-request-step4": {
+    "file": "images/stu-request-step4.jpg",
+    "title": "طلب غرفة · مراجعة الطلب قبل الإرسال",
+    "width": 360,
+    "role": "مشرف",
+    "group": "طلبات الغرف",
+    "journey": "R03",
+    "at": "2026-12-24T22:24:59.408Z"
+  },
+  "stu-request-cancelled": {
+    "file": "images/stu-request-cancelled.jpg",
+    "title": "طلب غرفة ملغى من مقدمه (360px)",
+    "width": 360,
+    "role": "طالب",
+    "group": "طلبات الغرف",
+    "journey": "R03",
+    "at": "2026-12-24T22:25:01.510Z"
+  },
+  "adm-requests": {
+    "file": "images/adm-requests.jpg",
+    "title": "قائمة طلبات الغرف لدى الإدارة",
+    "width": 1366,
+    "role": "الإدارة",
+    "group": "مراجعة الطلبات",
+    "journey": "R04",
+    "at": "2026-12-24T22:29:15.797Z"
+  },
+  "adm-request-review": {
+    "file": "images/adm-request-review.jpg",
+    "title": "تفاصيل الطلب ونموذج القرار",
+    "width": 1366,
+    "role": "الإدارة",
+    "group": "مراجعة الطلبات",
+    "journey": "R04",
+    "at": "2026-12-24T22:29:18.202Z"
+  },
+  "sup-request-changes": {
+    "file": "images/sup-request-changes.jpg",
+    "title": "طلب يحتاج تعديلًا مع رسالة الإدارة (الملاحظة الداخلية مخفية)",
+    "width": 1024,
+    "role": "مشرف",
+    "group": "طلبات الغرف",
+    "journey": "R07",
+    "at": "2026-12-24T22:29:30.958Z"
+  },
+  "sup-request-rejected": {
+    "file": "images/sup-request-rejected.jpg",
+    "title": "طلب مرفوض مع سبب الرفض (768px)",
+    "width": 768,
+    "role": "مشرف",
+    "group": "طلبات الغرف",
+    "journey": "R08",
+    "at": "2026-12-24T22:29:41.471Z"
+  },
+  "adm-requests-filtered": {
+    "file": "images/adm-requests-filtered.jpg",
+    "title": "فلترة الطلبات المعتمدة والبحث بالاسم",
+    "width": 1366,
+    "role": "الإدارة",
+    "group": "مراجعة الطلبات",
+    "journey": "R09",
+    "at": "2026-12-24T22:29:50.953Z"
+  },
+  "sup-room-setup": {
+    "file": "images/sup-room-setup.jpg",
+    "title": "غرفة معتمدة قيد التجهيز بانتظار المقدمة",
+    "width": 1366,
+    "role": "مشرف",
+    "group": "تجهيز الغرف",
+    "journey": "S01-web",
+    "at": "2026-12-24T22:37:17.656Z"
+  },
+  "sup-lesson-editor": {
+    "file": "images/sup-lesson-editor.jpg",
+    "title": "محرر الدرس: المحتوى وشرط الإتمام والتطبيق والأسئلة",
+    "width": 1366,
+    "role": "مشرف",
+    "group": "المحتوى التعليمي",
+    "journey": "S02-web",
+    "at": "2026-12-24T22:32:10.540Z"
+  },
+  "sup-lesson-preview": {
+    "file": "images/sup-lesson-preview.jpg",
+    "title": "معاينة الدرس كطالب قبل النشر (لا يمكن الإرسال)",
+    "width": 1366,
+    "role": "مشرف",
+    "group": "المحتوى التعليمي",
+    "journey": "S02-web",
+    "at": "2026-12-24T22:38:47.255Z"
+  },
+  "sup-plan": {
+    "file": "images/sup-plan.jpg",
+    "title": "خطة الغرفة لدى المشرف: وحدات ودروس منشورة ومجدولة",
+    "width": 1366,
+    "role": "مشرف",
+    "group": "المحتوى التعليمي",
+    "journey": "S02-web",
+    "at": "2026-12-24T22:38:48.772Z"
+  },
+  "sup-curriculum": {
+    "file": "images/sup-curriculum.jpg",
+    "title": "مصادر الغرفة والمقتطفات وطلب التحضير الجاهز",
+    "width": 1366,
+    "role": "مشرف",
+    "group": "المحتوى التعليمي",
+    "journey": "S03",
+    "at": "2026-12-24T22:39:09.580Z"
+  },
+  "sup-room-main-m": {
+    "file": "images/sup-room-main-m.jpg",
+    "title": "الغرفة لدى المشرف · هاتف 390",
+    "width": 390,
+    "role": "مشرف",
+    "group": "تجهيز الغرف",
+    "journey": "V03",
+    "at": "2026-12-24T22:39:16.553Z"
+  },
+  "sup-room-main-d": {
+    "file": "images/sup-room-main-d.jpg",
+    "title": "الغرفة لدى المشرف · حاسوب 1366",
+    "width": 1366,
+    "role": "مشرف",
+    "group": "تجهيز الغرف",
+    "journey": "V03",
+    "at": "2026-12-24T22:39:18.214Z"
+  },
+  "sup-plan-matrix-m": {
+    "file": "images/sup-plan-matrix-m.jpg",
+    "title": "خطة الدروس لدى المشرف · هاتف 390",
+    "width": 390,
+    "role": "مشرف",
+    "group": "المحتوى التعليمي",
+    "journey": "V03",
+    "at": "2026-12-24T22:39:20.194Z"
+  },
+  "sup-plan-matrix-d": {
+    "file": "images/sup-plan-matrix-d.jpg",
+    "title": "خطة الدروس لدى المشرف · حاسوب 1366",
+    "width": 1366,
+    "role": "مشرف",
+    "group": "المحتوى التعليمي",
+    "journey": "V03",
+    "at": "2026-12-24T22:39:21.943Z"
+  },
+  "sup-settings": {
+    "file": "images/sup-settings.jpg",
+    "title": "إعدادات الغرفة: المقدمة والغلاف والأيقونة واللون وسياسة الانضمام",
+    "width": 1366,
+    "role": "مشرف",
+    "group": "تجهيز الغرف",
+    "journey": "S01-web",
+    "at": "2026-12-24T22:37:18.612Z"
+  },
+  "sup-room-active": {
+    "file": "images/sup-room-active.jpg",
+    "title": "الغرفة بعد نشر المقدمة وتفعيلها",
+    "width": 1366,
+    "role": "مشرف",
+    "group": "تجهيز الغرف",
+    "journey": "S01-web",
+    "at": "2026-12-24T22:37:22.821Z"
+  },
+  "sup-invite-email": {
+    "file": "images/sup-invite-email.jpg",
+    "title": "إصدار دعوة بريدية للطالبة",
+    "width": 1366,
+    "role": "مشرف",
+    "group": "الدعوات",
+    "journey": "M01",
+    "at": "2026-12-24T22:41:36.163Z"
+  },
+  "stu-invite-email": {
+    "file": "images/stu-invite-email.jpg",
+    "title": "دعوة بريدية شخصية جاهزة للتأكيد",
+    "width": 390,
+    "role": "طالب",
+    "group": "الانضمام",
+    "journey": "M01",
+    "at": "2026-12-24T22:41:40.668Z"
+  },
+  "sup-invite-link": {
+    "file": "images/sup-invite-link.jpg",
+    "title": "رابط ورمز الدعوة مع واتساب وQR (رموز محلية تتطلب موافقة المشرف)",
+    "width": 1366,
+    "role": "مشرف",
+    "group": "الدعوات",
+    "journey": "M02",
+    "at": "2026-12-24T22:41:47.092Z"
+  },
+  "stu-join-preview": {
+    "file": "images/stu-join-preview.jpg",
+    "title": "معاينة الغرفة قبل طلب الانضمام بالرمز",
+    "width": 390,
+    "role": "طالب",
+    "group": "الانضمام",
+    "journey": "M03",
+    "at": "2026-12-24T22:41:51.559Z"
+  },
+  "stu-joins": {
+    "file": "images/stu-joins.jpg",
+    "title": "طلبات انضمام الطالب وحالتها",
+    "width": 390,
+    "role": "طالب",
+    "group": "الانضمام",
+    "journey": "M03",
+    "at": "2026-12-24T22:42:10.531Z"
+  },
+  "stu-join-invite": {
+    "file": "images/stu-join-invite.jpg",
+    "title": "التسجيل من رابط دعوة غرفة (الدعوة محفوظة)",
+    "width": 360,
+    "role": "طالب",
+    "group": "الانضمام",
+    "journey": "M04",
+    "at": "2026-12-24T22:42:12.440Z"
+  },
+  "stu-today-invite": {
+    "file": "images/stu-today-invite.jpg",
+    "title": "لوحة اليوم تذكّر بالدعوة المحفوظة",
+    "width": 360,
+    "role": "طالب",
+    "group": "الانضمام",
+    "journey": "M04",
+    "at": "2026-12-24T22:42:17.471Z"
+  },
+  "sup-members-pending": {
+    "file": "images/sup-members-pending.jpg",
+    "title": "طلبات الانضمام المعلقة لدى المشرف",
+    "width": 1366,
+    "role": "مشرف",
+    "group": "الأعضاء",
+    "journey": "M05",
+    "at": "2026-12-24T22:42:24.357Z"
+  },
+  "sup-members": {
+    "file": "images/sup-members.jpg",
+    "title": "أعضاء غرفة البرمجة بعد القبول",
+    "width": 1366,
+    "role": "مشرف",
+    "group": "الأعضاء",
+    "journey": "M05",
+    "at": "2026-12-24T22:42:51.365Z"
+  },
+  "edge-duplicate-join": {
+    "file": "images/edge-duplicate-join.jpg",
+    "title": "محاولة طلب انضمام مكرر من عضو نشط",
+    "width": 390,
+    "role": "طالب",
+    "group": "الحالات الاستثنائية",
+    "journey": "M06",
+    "at": "2026-12-24T22:42:57.359Z"
+  },
+  "sup-invites-list": {
+    "file": "images/sup-invites-list.jpg",
+    "title": "سجل الدعوات بعد إعادة الإصدار",
+    "width": 1366,
+    "role": "مشرف",
+    "group": "الدعوات",
+    "journey": "M07",
+    "at": "2026-12-24T22:43:02.454Z"
+  },
+  "edge-revoked-invite": {
+    "file": "images/edge-revoked-invite.jpg",
+    "title": "رمز قديم بعد إعادة الإصدار: «انتهت الدعوة»",
+    "width": 390,
+    "role": "طالب",
+    "group": "الحالات الاستثنائية",
+    "journey": "M07",
+    "at": "2026-12-24T22:43:06.839Z"
+  },
+  "stu-join-withdrawn": {
+    "file": "images/stu-join-withdrawn.jpg",
+    "title": "سحب طلب الانضمام قبل الموافقة",
+    "width": 430,
+    "role": "طالب",
+    "group": "الانضمام",
+    "journey": "M08",
+    "at": "2026-12-24T22:43:35.710Z"
+  },
+  "sup-members-rejected": {
+    "file": "images/sup-members-rejected.jpg",
+    "title": "رفض طلب انضمام",
+    "width": 1366,
+    "role": "مشرف",
+    "group": "الأعضاء",
+    "journey": "M09",
+    "at": "2026-12-24T22:44:33.237Z"
+  },
+  "edge-room-full": {
+    "file": "images/edge-room-full.jpg",
+    "title": "معاينة غرفة مكتملة السعة دون زر انضمام",
+    "width": 390,
+    "role": "طالب",
+    "group": "الحالات الاستثنائية",
+    "journey": "M11",
+    "at": "2026-12-24T22:45:55.532Z"
+  },
+  "stu-my-rooms": {
+    "file": "images/stu-my-rooms.jpg",
+    "title": "«غرفي» لطالبة في ثلاث غرف",
+    "width": 390,
+    "role": "طالب",
+    "group": "الانضمام",
+    "journey": "M12",
+    "at": "2026-12-24T22:46:00.355Z"
+  },
+  "dual-learn": {
+    "file": "images/dual-learn.jpg",
+    "title": "المستخدم المزدوج: «أتعلّم» يعرض غرفة البرمجة",
+    "width": 768,
+    "role": "مزدوج",
+    "group": "الأدوار",
+    "journey": "M12",
+    "at": "2026-12-24T22:46:04.063Z"
+  },
+  "dual-teach": {
+    "file": "images/dual-teach.jpg",
+    "title": "المستخدم المزدوج: «أشرف» يعرض حلقته",
+    "width": 768,
+    "role": "مزدوج",
+    "group": "الأدوار",
+    "journey": "M12",
+    "at": "2026-12-24T22:46:04.618Z"
+  },
+  "stu-rooms-matrix-m": {
+    "file": "images/stu-rooms-matrix-m.jpg",
+    "title": "غرفي (طالب) · هاتف 390",
+    "width": 390,
+    "role": "طالب",
+    "group": "الانضمام",
+    "journey": "V04",
+    "at": "2026-12-24T22:46:09.564Z"
+  },
+  "stu-rooms-matrix-d": {
+    "file": "images/stu-rooms-matrix-d.jpg",
+    "title": "غرفي (طالب) · حاسوب 1366",
+    "width": 1366,
+    "role": "طالب",
+    "group": "الانضمام",
+    "journey": "V04",
+    "at": "2026-12-24T22:46:11.213Z"
+  },
+  "sup-members-matrix-m": {
+    "file": "images/sup-members-matrix-m.jpg",
+    "title": "أعضاء الغرفة (مشرف) · هاتف 390",
+    "width": 390,
+    "role": "مشرف",
+    "group": "الأعضاء",
+    "journey": "V04",
+    "at": "2026-12-24T22:46:18.574Z"
+  },
+  "sup-members-matrix-d": {
+    "file": "images/sup-members-matrix-d.jpg",
+    "title": "أعضاء الغرفة (مشرف) · حاسوب 1366",
+    "width": 1366,
+    "role": "مشرف",
+    "group": "الأعضاء",
+    "journey": "V04",
+    "at": "2026-12-24T22:46:20.313Z"
+  },
+  "sup-review-queue": {
+    "file": "images/sup-review-queue.jpg",
+    "title": "قائمة التصحيح لدى المشرف",
+    "width": 1366,
+    "role": "مشرف",
+    "group": "التصحيح",
+    "journey": "L03",
+    "at": "2026-12-24T22:55:10.000Z"
+  },
+  "stu-followup-agree": {
+    "file": "images/stu-followup-agree.jpg",
+    "title": "متابعة الطالب: اعتماد موعد لإنجاز الدرس",
+    "width": 430,
+    "role": "طالب",
+    "group": "المتابعة",
+    "journey": "L01",
+    "at": "2026-12-24T22:51:48.382Z"
+  },
+  "stu-lesson": {
+    "file": "images/stu-lesson.jpg",
+    "title": "الدرس لدى الطالبة: الهدف والفكرة والمصدر والمثال والتطبيق والاختبار",
+    "width": 390,
+    "role": "طالب",
+    "group": "التعلم",
+    "journey": "L02",
+    "at": "2026-12-24T22:54:59.775Z"
+  },
+  "stu-lesson-submitted": {
+    "file": "images/stu-lesson-submitted.jpg",
+    "title": "بعد تسليم التطبيق والاختبار: المحاولات قيد المراجعة",
+    "width": 390,
+    "role": "طالب",
+    "group": "التعلم",
+    "journey": "L02",
+    "at": "2026-12-24T22:55:03.629Z"
+  },
+  "sup-review-done": {
+    "file": "images/sup-review-done.jpg",
+    "title": "بعد قبول التطبيق وتصحيح الاختبار",
+    "width": 1366,
+    "role": "مشرف",
+    "group": "التصحيح",
+    "journey": "L03",
+    "at": "2026-12-24T22:55:25.991Z"
+  },
+  "stu-task-returned": {
+    "file": "images/stu-task-returned.jpg",
+    "title": "تطبيق أعاده المشرف مع ملاحظاته، وإعادة التسليم",
+    "width": 390,
+    "role": "طالب",
+    "group": "التعلم",
+    "journey": "L04",
+    "at": "2026-12-24T22:55:59.514Z"
+  },
+  "stu-plan": {
+    "file": "images/stu-plan.jpg",
+    "title": "خطة الطالبة المتقدمة: دروس مكتملة ومقفلة",
+    "width": 390,
+    "role": "طالب",
+    "group": "التعلم",
+    "journey": "L04",
+    "at": "2026-12-24T23:14:55.586Z"
+  },
+  "stu-quiz-failed": {
+    "file": "images/stu-quiz-failed.jpg",
+    "title": "اختبار غير ناجح بعد التصحيح مع إمكانية الإعادة",
+    "width": 390,
+    "role": "طالب",
+    "group": "التعلم",
+    "journey": "L05",
+    "at": "2026-12-24T23:03:09.954Z"
+  },
+  "stu-followup-late": {
+    "file": "images/stu-followup-late.jpg",
+    "title": "درس متأخر مع طلب تمديد وطلب مساعدة",
+    "width": 390,
+    "role": "طالب",
+    "group": "المتابعة",
+    "journey": "L08",
+    "at": "2026-12-24T22:59:36.457Z"
+  },
+  "stu-today-late": {
+    "file": "images/stu-today-late.jpg",
+    "title": "لوحة اليوم لطالبة متأخرة: عبء الأسبوع وخطة التعافي",
+    "width": 390,
+    "role": "طالب",
+    "group": "المتابعة",
+    "journey": "L08",
+    "at": "2026-12-24T22:59:38.956Z"
+  },
+  "sup-followup": {
+    "file": "images/sup-followup.jpg",
+    "title": "متابعة الطلاب لدى المشرف: ملخص الغرفة",
+    "width": 1366,
+    "role": "مشرف",
+    "group": "المتابعة",
+    "journey": "L08",
+    "at": "2026-12-24T22:59:44.226Z"
+  },
+  "sup-followup-matrix": {
+    "file": "images/sup-followup-matrix.jpg",
+    "title": "مصفوفة متابعة الطلاب والدروس",
+    "width": 1366,
+    "role": "مشرف",
+    "group": "المتابعة",
+    "journey": "L08",
+    "at": "2026-12-24T22:59:45.215Z"
+  },
+  "sup-followup-extended": {
+    "file": "images/sup-followup-extended.jpg",
+    "title": "بعد تمديد الموعد وحفظ ملاحظة خاصة وإغلاق طلب المساعدة",
+    "width": 1366,
+    "role": "مشرف",
+    "group": "المتابعة",
+    "journey": "L08",
+    "at": "2026-12-24T22:59:48.883Z"
+  },
+  "sup-followup-math": {
+    "file": "images/sup-followup-math.jpg",
+    "title": "متابعة غرفة الرياضيات: متأخرة ومؤشر صعوبة",
+    "width": 1024,
+    "role": "مشرف",
+    "group": "المتابعة",
+    "journey": "L09",
+    "at": "2026-12-24T23:17:52.578Z"
+  },
+  "stu-lesson-matrix-m": {
+    "file": "images/stu-lesson-matrix-m.jpg",
+    "title": "صفحة الدرس (طالب) · هاتف 390",
+    "width": 390,
+    "role": "طالب",
+    "group": "التعلم",
+    "journey": "V05",
+    "at": "2026-12-24T23:18:14.272Z"
+  },
+  "stu-lesson-matrix-d": {
+    "file": "images/stu-lesson-matrix-d.jpg",
+    "title": "صفحة الدرس (طالب) · حاسوب 1366",
+    "width": 1366,
+    "role": "طالب",
+    "group": "التعلم",
+    "journey": "V05",
+    "at": "2026-12-24T23:18:17.944Z"
+  },
+  "stu-plan-matrix-m": {
+    "file": "images/stu-plan-matrix-m.jpg",
+    "title": "خطة الغرفة (طالب) · هاتف 390",
+    "width": 390,
+    "role": "طالب",
+    "group": "التعلم",
+    "journey": "V05",
+    "at": "2026-12-24T23:18:27.283Z"
+  },
+  "stu-plan-matrix-d": {
+    "file": "images/stu-plan-matrix-d.jpg",
+    "title": "خطة الغرفة (طالب) · حاسوب 1366",
+    "width": 1366,
+    "role": "طالب",
+    "group": "التعلم",
+    "journey": "V05",
+    "at": "2026-12-24T23:18:30.889Z"
+  },
+  "stu-followup-matrix-m": {
+    "file": "images/stu-followup-matrix-m.jpg",
+    "title": "متابعتي (طالب) · هاتف 390",
+    "width": 390,
+    "role": "طالب",
+    "group": "المتابعة",
+    "journey": "V05",
+    "at": "2026-12-24T23:18:39.487Z"
+  },
+  "stu-followup-matrix-d": {
+    "file": "images/stu-followup-matrix-d.jpg",
+    "title": "متابعتي (طالب) · حاسوب 1366",
+    "width": 1366,
+    "role": "طالب",
+    "group": "المتابعة",
+    "journey": "V05",
+    "at": "2026-12-24T23:18:43.032Z"
+  },
+  "stu-today-matrix-m": {
+    "file": "images/stu-today-matrix-m.jpg",
+    "title": "لوحة اليوم (طالب) · هاتف 390",
+    "width": 390,
+    "role": "طالب",
+    "group": "المتابعة",
+    "journey": "V05",
+    "at": "2026-12-24T23:18:47.471Z"
+  },
+  "stu-today-matrix-d": {
+    "file": "images/stu-today-matrix-d.jpg",
+    "title": "لوحة اليوم (طالب) · حاسوب 1366",
+    "width": 1366,
+    "role": "طالب",
+    "group": "المتابعة",
+    "journey": "V05",
+    "at": "2026-12-24T23:18:51.056Z"
+  },
+  "sup-matrix-matrix-m": {
+    "file": "images/sup-matrix-matrix-m.jpg",
+    "title": "مصفوفة المتابعة (مشرف) · هاتف 390",
+    "width": 390,
+    "role": "مشرف",
+    "group": "المتابعة",
+    "journey": "V05",
+    "at": "2026-12-24T23:18:58.875Z"
+  },
+  "sup-matrix-matrix-d": {
+    "file": "images/sup-matrix-matrix-d.jpg",
+    "title": "مصفوفة المتابعة (مشرف) · حاسوب 1366",
+    "width": 1366,
+    "role": "مشرف",
+    "group": "المتابعة",
+    "journey": "V05",
+    "at": "2026-12-24T23:19:02.449Z"
+  },
+  "sup-review-empty": {
+    "file": "images/sup-review-empty.jpg",
+    "title": "قائمة التصحيح بعد إنهاء المراجعات (حالة فارغة)",
+    "width": 1366,
+    "role": "مشرف",
+    "group": "التصحيح",
+    "journey": "L07",
+    "at": "2026-12-24T23:17:30.536Z"
+  },
+  "issue-005-after": {
+    "file": "images/issue-005-after.jpg",
+    "title": "بعد الإصلاح: تبويب «المتابعة» داخل الغرفة للطالبة",
+    "width": 390,
+    "role": "طالب",
+    "group": "الإصلاحات",
+    "journey": "X05",
+    "at": "2026-12-24T23:24:06.570Z"
+  },
+  "issue-007-after": {
+    "file": "images/issue-007-after.jpg",
+    "title": "بعد الإصلاح: تواريخ سجل الطلب بتوقيت الجهاز (الرياض)",
+    "width": 1024,
+    "role": "مشرف",
+    "group": "الإصلاحات",
+    "journey": "X07",
+    "at": "2026-12-24T23:24:10.254Z"
+  },
+  "stu-message": {
+    "file": "images/stu-message.jpg",
+    "title": "رسالة خاصة من الطالبة إلى مشرف الغرفة (360px)",
+    "width": 360,
+    "role": "طالب",
+    "group": "المراسلة",
+    "journey": "C02",
+    "at": "2026-12-24T23:26:31.942Z"
+  },
+  "sup-alerts": {
+    "file": "images/sup-alerts.jpg",
+    "title": "إشعارات المشرف (رسائل وطلبات انضمام ومتابعة)",
+    "width": 1366,
+    "role": "مشرف",
+    "group": "الإشعارات",
+    "journey": "C02",
+    "at": "2026-12-24T23:26:36.511Z"
+  },
+  "sup-message-reply": {
+    "file": "images/sup-message-reply.jpg",
+    "title": "رد المشرف على رسالة الطالبة من رابط الإشعار",
+    "width": 1366,
+    "role": "مشرف",
+    "group": "المراسلة",
+    "journey": "C02",
+    "at": "2026-12-24T23:26:40.781Z"
+  },
+  "stu-announcements": {
+    "file": "images/stu-announcements.jpg",
+    "title": "إعلانات الغرفة لدى الطالبة",
+    "width": 390,
+    "role": "طالب",
+    "group": "الإعلانات",
+    "journey": "C03",
+    "at": "2026-12-24T23:35:57.956Z"
+  },
+  "stu-report-comment": {
+    "file": "images/stu-report-comment.jpg",
+    "title": "نموذج البلاغ عن تعليق محدد",
+    "width": 390,
+    "role": "طالب",
+    "group": "البلاغات",
+    "journey": "C05",
+    "at": "2026-12-24T23:27:46.862Z"
+  },
+  "stu-report-lesson": {
+    "file": "images/stu-report-lesson.jpg",
+    "title": "بلاغ عام عن درس (الهوية لا تُكشف للطرف المبلّغ عنه)",
+    "width": 390,
+    "role": "طالب",
+    "group": "البلاغات",
+    "journey": "C06",
+    "at": "2026-12-24T23:27:56.444Z"
+  },
+  "stu-today-review": {
+    "file": "images/stu-today-review.jpg",
+    "title": "لوحة اليوم: مراجعة مستحقة اقترحها المشرف",
+    "width": 390,
+    "role": "طالب",
+    "group": "المتابعة الذكية",
+    "journey": "C08",
+    "at": "2026-12-24T23:36:21.790Z"
+  },
+  "stu-messages-matrix-m": {
+    "file": "images/stu-messages-matrix-m.jpg",
+    "title": "المراسلة (طالب) · هاتف 390",
+    "width": 390,
+    "role": "طالب",
+    "group": "المراسلة",
+    "journey": "V06",
+    "at": "2026-12-24T23:36:32.090Z"
+  },
+  "stu-messages-matrix-d": {
+    "file": "images/stu-messages-matrix-d.jpg",
+    "title": "المراسلة (طالب) · حاسوب 1366",
+    "width": 1366,
+    "role": "طالب",
+    "group": "المراسلة",
+    "journey": "V06",
+    "at": "2026-12-24T23:36:35.647Z"
+  },
+  "stu-discussion-matrix-m": {
+    "file": "images/stu-discussion-matrix-m.jpg",
+    "title": "نقاش الدرس (طالب) · هاتف 390",
+    "width": 390,
+    "role": "طالب",
+    "group": "النقاش",
+    "journey": "V06",
+    "at": "2026-12-24T23:36:46.809Z"
+  },
+  "stu-discussion-matrix-d": {
+    "file": "images/stu-discussion-matrix-d.jpg",
+    "title": "نقاش الدرس (طالب) · حاسوب 1366",
+    "width": 1366,
+    "role": "طالب",
+    "group": "النقاش",
+    "journey": "V06",
+    "at": "2026-12-24T23:36:50.422Z"
+  },
+  "sup-messages-matrix-m": {
+    "file": "images/sup-messages-matrix-m.jpg",
+    "title": "المراسلة (مشرف) · هاتف 390",
+    "width": 390,
+    "role": "مشرف",
+    "group": "المراسلة",
+    "journey": "V06",
+    "at": "2026-12-24T23:36:59.145Z"
+  },
+  "sup-messages-matrix-d": {
+    "file": "images/sup-messages-matrix-d.jpg",
+    "title": "المراسلة (مشرف) · حاسوب 1366",
+    "width": 1366,
+    "role": "مشرف",
+    "group": "المراسلة",
+    "journey": "V06",
+    "at": "2026-12-24T23:37:02.659Z"
+  },
+  "sup-group-message": {
+    "file": "images/sup-group-message.jpg",
+    "title": "رسالة جماعية لطالبين متأخرين",
+    "width": 1366,
+    "role": "مشرف",
+    "group": "المراسلة",
+    "journey": "C04",
+    "at": "2026-12-24T23:32:24.037Z"
+  },
+  "stu-group-received": {
+    "file": "images/stu-group-received.jpg",
+    "title": "الطالب الغائب يستلم رسالة المجموعة في محادثته",
+    "width": 390,
+    "role": "طالب",
+    "group": "المراسلة",
+    "journey": "C04",
+    "at": "2026-12-24T23:36:03.265Z"
+  },
+  "stu-discussion": {
+    "file": "images/stu-discussion.jpg",
+    "title": "نقاش الدرس بين الطلاب والمشرف",
+    "width": 390,
+    "role": "طالب",
+    "group": "النقاش",
+    "journey": "C01",
+    "at": "2026-12-24T23:35:43.033Z"
+  },
+  "stu-alerts": {
+    "file": "images/stu-alerts.jpg",
+    "title": "إشعارات الطالبة وتفضيلات ساعات الهدوء",
+    "width": 390,
+    "role": "طالب",
+    "group": "الإشعارات",
+    "journey": "C07",
+    "at": "2026-12-24T23:36:14.218Z"
+  },
+  "issue-009-after": {
+    "file": "images/issue-009-after.jpg",
+    "title": "بعد الإصلاح: المشرف يقرأ نقاش الدرس ويشارك فيه",
+    "width": 1366,
+    "role": "مشرف",
+    "group": "الإصلاحات",
+    "journey": "X09",
+    "at": "2026-12-24T23:37:26.570Z"
+  },
+  "adm-challenge": {
+    "file": "images/adm-challenge.jpg",
+    "title": "شاشة التحقق الإضافي لدخول الإدارة",
+    "width": 1366,
+    "role": "الإدارة",
+    "group": "الإدارة المركزية",
+    "journey": "AD01",
+    "at": "2026-12-24T23:47:04.817Z"
+  },
+  "adm-challenge-error": {
+    "file": "images/adm-challenge-error.jpg",
+    "title": "رمز إدارة خاطئ: رسالة واضحة (الرمز محجوب)",
+    "width": 1366,
+    "role": "الإدارة",
+    "group": "الإدارة المركزية",
+    "journey": "AD01",
+    "at": "2026-12-24T23:47:08.497Z"
+  },
+  "adm-overview": {
+    "file": "images/adm-overview.jpg",
+    "title": "لوحة الإدارة: نشاط المنصة ومراقبة التشغيل (آخر 7 أيام)",
+    "width": 1366,
+    "role": "الإدارة",
+    "group": "الإدارة المركزية",
+    "journey": "AD02",
+    "at": "2026-12-24T23:47:13.800Z"
+  },
+  "adm-users": {
+    "file": "images/adm-users.jpg",
+    "title": "دليل الحسابات مفلترًا بدور المشرف",
+    "width": 1366,
+    "role": "الإدارة",
+    "group": "الإدارة المركزية",
+    "journey": "AD03",
+    "at": "2026-12-24T23:47:16.616Z"
+  },
+  "adm-user-detail": {
+    "file": "images/adm-user-detail.jpg",
+    "title": "ملف حساب المستخدم المزدوج: غرف الإشراف وغرف التعلم والسجل",
+    "width": 1366,
+    "role": "الإدارة",
+    "group": "الإدارة المركزية",
+    "journey": "AD03",
+    "at": "2026-12-24T23:47:20.917Z"
+  },
+  "adm-account-action": {
+    "file": "images/adm-account-action.jpg",
+    "title": "سجل إجراءات الحساب بعد التنبيه والإيقاف",
+    "width": 1366,
+    "role": "الإدارة",
+    "group": "الإدارة المركزية",
+    "journey": "AD04",
+    "at": "2026-12-24T23:39:56.092Z"
+  },
+  "stu-suspended": {
+    "file": "images/stu-suspended.jpg",
+    "title": "ما يراه حساب موقوف مؤقتًا",
+    "width": 390,
+    "role": "طالب",
+    "group": "الإدارة المركزية",
+    "journey": "AD04",
+    "at": "2026-12-24T23:40:13.897Z"
+  },
+  "adm-rooms": {
+    "file": "images/adm-rooms.jpg",
+    "title": "دليل الغرف النشطة لدى الإدارة",
+    "width": 1366,
+    "role": "الإدارة",
+    "group": "الغرف",
+    "journey": "AD05",
+    "at": "2026-12-24T23:47:25.846Z"
+  },
+  "adm-room-inspection": {
+    "file": "images/adm-room-inspection.jpg",
+    "title": "المعاينة الإدارية للغرفة مع الجودة والمتابعة",
+    "width": 1366,
+    "role": "الإدارة",
+    "group": "الغرف",
+    "journey": "AD05",
+    "at": "2026-12-24T23:47:28.309Z"
+  },
+  "adm-supervisors": {
+    "file": "images/adm-supervisors.jpg",
+    "title": "المشرفون وغرفهم",
+    "width": 1366,
+    "role": "الإدارة",
+    "group": "الغرف",
+    "journey": "AD05",
+    "at": "2026-12-24T23:47:32.080Z"
+  },
+  "adm-memberships": {
+    "file": "images/adm-memberships.jpg",
+    "title": "العضويات عبر الغرف",
+    "width": 1366,
+    "role": "الإدارة",
+    "group": "الغرف",
+    "journey": "AD05",
+    "at": "2026-12-24T23:47:33.706Z"
+  },
+  "adm-reports": {
+    "file": "images/adm-reports.jpg",
+    "title": "قائمة البلاغات لدى الإدارة",
+    "width": 1366,
+    "role": "الإدارة",
+    "group": "البلاغات",
+    "journey": "AD06",
+    "at": "2026-12-24T23:47:37.206Z"
+  },
+  "stu-room-paused": {
+    "file": "images/stu-room-paused.jpg",
+    "title": "غرفة متوقفة مؤقتًا لدى الطالبة: قراءة دون تسليم",
+    "width": 390,
+    "role": "طالب",
+    "group": "حالات الغرفة",
+    "journey": "AD08",
+    "at": "2026-12-24T23:41:28.847Z"
+  },
+  "pub-contact-sent": {
+    "file": "images/pub-contact-sent.jpg",
+    "title": "تأكيد استلام رسالة التواصل برقم متابعة",
+    "width": 390,
+    "role": "زائر",
+    "group": "الصفحات العامة",
+    "journey": "AD09",
+    "at": "2026-12-24T23:41:57.414Z"
+  },
+  "adm-overview-matrix-m": {
+    "file": "images/adm-overview-matrix-m.jpg",
+    "title": "لوحة الإدارة · هاتف 390",
+    "width": 390,
+    "role": "الإدارة",
+    "group": "الإدارة المركزية",
+    "journey": "V07",
+    "at": "2026-12-24T23:48:25.024Z"
+  },
+  "adm-overview-matrix-d": {
+    "file": "images/adm-overview-matrix-d.jpg",
+    "title": "لوحة الإدارة · حاسوب 1366",
+    "width": 1366,
+    "role": "الإدارة",
+    "group": "الإدارة المركزية",
+    "journey": "V07",
+    "at": "2026-12-24T23:48:28.593Z"
+  },
+  "adm-users-matrix-m": {
+    "file": "images/adm-users-matrix-m.jpg",
+    "title": "دليل الحسابات · هاتف 390",
+    "width": 390,
+    "role": "الإدارة",
+    "group": "الإدارة المركزية",
+    "journey": "V07",
+    "at": "2026-12-24T23:48:32.419Z"
+  },
+  "adm-users-matrix-d": {
+    "file": "images/adm-users-matrix-d.jpg",
+    "title": "دليل الحسابات · حاسوب 1366",
+    "width": 1366,
+    "role": "الإدارة",
+    "group": "الإدارة المركزية",
+    "journey": "V07",
+    "at": "2026-12-24T23:48:36.075Z"
+  },
+  "adm-reports-matrix-m": {
+    "file": "images/adm-reports-matrix-m.jpg",
+    "title": "البلاغات · هاتف 390",
+    "width": 390,
+    "role": "الإدارة",
+    "group": "البلاغات",
+    "journey": "V07",
+    "at": "2026-12-24T23:48:41.467Z"
+  },
+  "adm-reports-matrix-d": {
+    "file": "images/adm-reports-matrix-d.jpg",
+    "title": "البلاغات · حاسوب 1366",
+    "width": 1366,
+    "role": "الإدارة",
+    "group": "البلاغات",
+    "journey": "V07",
+    "at": "2026-12-24T23:48:45.006Z"
+  },
+  "adm-report-decision": {
+    "file": "images/adm-report-decision.jpg",
+    "title": "قرار البلاغ: معالجة وإخفاء المحتوى",
+    "width": 1366,
+    "role": "الإدارة",
+    "group": "البلاغات",
+    "journey": "AD06",
+    "at": "2026-12-24T23:45:32.141Z"
+  },
+  "adm-report-history": {
+    "file": "images/adm-report-history.jpg",
+    "title": "سجل معالجة البلاغ",
+    "width": 1366,
+    "role": "الإدارة",
+    "group": "البلاغات",
+    "journey": "AD06",
+    "at": "2026-12-24T23:47:38.993Z"
+  },
+  "adm-quality": {
+    "file": "images/adm-quality.jpg",
+    "title": "تقييم جودة عينة درس والقرار الإداري",
+    "width": 1366,
+    "role": "الإدارة",
+    "group": "الجودة",
+    "journey": "AD07",
+    "at": "2026-12-24T23:45:52.575Z"
+  },
+  "sup-room-completed": {
+    "file": "images/sup-room-completed.jpg",
+    "title": "غرفة مكتملة لدى المشرف (يبقى طلب الإغلاق ظاهرًا للإدارة)",
+    "width": 768,
+    "role": "مشرف",
+    "group": "حالات الغرفة",
+    "journey": "AD08",
+    "at": "2026-12-24T23:47:53.056Z"
+  },
+  "stu-room-completed": {
+    "file": "images/stu-room-completed.jpg",
+    "title": "غرفة مكتملة لدى العضوة: قراءة دون تسليم جديد",
+    "width": 390,
+    "role": "طالب",
+    "group": "حالات الغرفة",
+    "journey": "AD08",
+    "at": "2026-12-24T23:48:01.331Z"
+  },
+  "adm-room-closed": {
+    "file": "images/adm-room-closed.jpg",
+    "title": "إغلاق إداري للغرفة بسبب مسجل",
+    "width": 1366,
+    "role": "الإدارة",
+    "group": "حالات الغرفة",
+    "journey": "AD08",
+    "at": "2026-12-24T23:48:08.528Z"
+  },
+  "adm-room-history": {
+    "file": "images/adm-room-history.jpg",
+    "title": "سجل قرارات الغرفة: إيقاف، استئناف، طلب إغلاق، إتمام، إغلاق، إعادة فتح",
+    "width": 1366,
+    "role": "الإدارة",
+    "group": "حالات الغرفة",
+    "journey": "AD08",
+    "at": "2026-12-24T23:48:20.162Z"
+  },
+  "edge-student-admin": {
+    "file": "images/edge-student-admin.jpg",
+    "title": "طالب يحاول فتح إدارة الغرف: رسالة صلاحية",
+    "width": 390,
+    "role": "طالب",
+    "group": "الحالات الاستثنائية",
+    "journey": "E01",
+    "at": "2026-12-24T23:54:03.223Z"
+  },
+  "edge-invalid-capacity": {
+    "file": "images/edge-invalid-capacity.jpg",
+    "title": "رفض طلب غرفة سعته أقل من العدد المتوقع",
+    "width": 1366,
+    "role": "مشرف",
+    "group": "الحالات الاستثنائية",
+    "journey": "E06",
+    "at": "2026-12-24T23:51:20.180Z"
+  },
+  "edge-session-expired": {
+    "file": "images/edge-session-expired.jpg",
+    "title": "إرسال رسالة بعد انتهاء الجلسة",
+    "width": 390,
+    "role": "طالب",
+    "group": "الحالات الاستثنائية",
+    "journey": "E08",
+    "at": "2026-12-24T23:54:42.111Z"
+  },
+  "adm-health-after": {
+    "file": "images/adm-health-after.jpg",
+    "title": "مراقبة التشغيل بعد النسخ الاحتياطي ومرور دورات الجدولة",
+    "width": 1366,
+    "role": "الإدارة",
+    "group": "الإدارة المركزية",
+    "journey": "E12",
+    "at": "2026-12-24T23:54:57.358Z"
+  },
+  "stu-rooms-empty": {
+    "file": "images/stu-rooms-empty.jpg",
+    "title": "«غرفي» لطالب بلا عضويات (حالة فارغة، 360px)",
+    "width": 360,
+    "role": "طالب",
+    "group": "الحالات الفارغة",
+    "journey": "V08",
+    "at": "2026-12-24T23:55:00.952Z"
+  },
+  "stu-messages-empty": {
+    "file": "images/stu-messages-empty.jpg",
+    "title": "الرسائل لطالب بلا غرف (حالة فارغة)",
+    "width": 360,
+    "role": "طالب",
+    "group": "الحالات الفارغة",
+    "journey": "V08",
+    "at": "2026-12-24T23:55:03.272Z"
+  },
+  "edge-contact-short": {
+    "file": "images/edge-contact-short.jpg",
+    "title": "رسالة تواصل أقصر من الحد الأدنى",
+    "width": 390,
+    "role": "زائر",
+    "group": "الحالات الاستثنائية",
+    "journey": "E06",
+    "at": "2026-12-24T23:54:35.269Z"
+  },
+  "sup-change-request": {
+    "file": "images/sup-change-request.jpg",
+    "title": "طلب تعديل بيانات غرفة قائمة (المادة ثابتة للقراءة)",
+    "width": 1366,
+    "role": "مشرف",
+    "group": "طلبات الغرف",
+    "journey": "X10",
+    "at": "2026-12-25T00:03:53.183Z"
+  },
+  "stu-rooms-search": {
+    "file": "images/stu-rooms-search.jpg",
+    "title": "البحث في «غرفي» بكلمة «الإنجليزية»",
+    "width": 390,
+    "role": "طالب",
+    "group": "الانضمام",
+    "journey": "X11",
+    "at": "2026-12-25T00:04:18.520Z"
+  },
+  "acc-keyboard-focus": {
+    "file": "images/acc-keyboard-focus.jpg",
+    "title": "تنقل لوحة المفاتيح: إبراز العنصر المحدد",
+    "width": 1366,
+    "role": "طالب",
+    "group": "إمكانية الوصول",
+    "journey": "X12",
+    "at": "2026-12-25T00:04:22.939Z"
+  },
+  "stu-loading": {
+    "file": "images/stu-loading.jpg",
+    "title": "حالة التحميل في لوحة اليوم (اتصال بطيء)",
+    "width": 390,
+    "role": "طالب",
+    "group": "الحالات الفارغة",
+    "journey": "X13",
+    "at": "2026-12-25T00:04:27.997Z"
+  },
+  "stu-long-content-m": {
+    "file": "images/stu-long-content-m.jpg",
+    "title": "نقاش بمحتوى طويل ورابط طويل · هاتف 390",
+    "width": 390,
+    "role": "طالب",
+    "group": "النقاش",
+    "journey": "X14",
+    "at": "2026-12-25T00:04:42.443Z"
+  },
+  "stu-long-content-d": {
+    "file": "images/stu-long-content-d.jpg",
+    "title": "نقاش بمحتوى طويل ورابط طويل · حاسوب 1366",
+    "width": 1366,
+    "role": "طالب",
+    "group": "النقاش",
+    "journey": "X14",
+    "at": "2026-12-25T00:04:46.144Z"
+  }
+}
